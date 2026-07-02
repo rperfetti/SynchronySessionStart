@@ -1,7 +1,7 @@
-<Activity mc:Ignorable="sap sap2010" x:Class="Main" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:l="clr-namespace:Local_Encrypted_Credentials;assembly=Local Encrypted Credentials" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:l="clr-namespace:Local_Encrypted_Credentials;assembly=Local Encrypted Credentials" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <x:Members>
-    <x:Property Name="uieFidelityApp" Type="OutArgument(ui:UiElement)" />
-    <x:Property Name="blnFidelityAppReady" Type="OutArgument(x:Boolean)" />
+    <x:Property Name="uieSiteApp" Type="OutArgument(ui:UiElement)" />
+    <x:Property Name="blnSiteAppReady" Type="OutArgument(x:Boolean)" />
   </x:Members>
   <VisualBasic.Settings>
     <x:Null />
@@ -50,102 +50,110 @@
       <x:String>UiPath.UIAutomationNext.Activities</x:String>
       <x:String>UiPath.Shared.Activities</x:String>
       <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
     <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Local Encrypted Credentials</AssemblyReference>
       <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
       <AssemblyReference>mscorlib</AssemblyReference>
       <AssemblyReference>PresentationCore</AssemblyReference>
       <AssemblyReference>PresentationFramework</AssemblyReference>
       <AssemblyReference>System</AssemblyReference>
       <AssemblyReference>System.Activities</AssemblyReference>
       <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
       <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
       <AssemblyReference>System.Core</AssemblyReference>
       <AssemblyReference>System.Data</AssemblyReference>
       <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.Process</AssemblyReference>
       <AssemblyReference>System.Drawing</AssemblyReference>
       <AssemblyReference>System.Drawing.Common</AssemblyReference>
       <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
       <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
       <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
       <AssemblyReference>System.ObjectModel</AssemblyReference>
       <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
       <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
       <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Text.Encoding.CodePages</AssemblyReference>
       <AssemblyReference>System.Xaml</AssemblyReference>
       <AssemblyReference>System.Xml</AssemblyReference>
       <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Cryptography</AssemblyReference>
+      <AssemblyReference>UiPath.Cryptography.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
       <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
       <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
       <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
       <AssemblyReference>UiPath.Workflow</AssemblyReference>
       <AssemblyReference>WindowsBase</AssemblyReference>
-      <AssemblyReference>Local Encrypted Credentials</AssemblyReference>
-      <AssemblyReference>UiPath.Platform</AssemblyReference>
-      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
-      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
-      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
-      <AssemblyReference>UiPath.Cryptography</AssemblyReference>
-      <AssemblyReference>System.Memory</AssemblyReference>
-      <AssemblyReference>System.Text.Encoding.CodePages</AssemblyReference>
-      <AssemblyReference>UiPath.Cryptography.Activities</AssemblyReference>
-      <AssemblyReference>System.Net.Primitives</AssemblyReference>
-      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
-      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
-      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
-      <AssemblyReference>System.Net.WebClient</AssemblyReference>
-      <AssemblyReference>System.Net.Requests</AssemblyReference>
-      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
-      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
-      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
-      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
-      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
-      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
-      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
-      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
-      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
-      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
-      <AssemblyReference>System.ComponentModel</AssemblyReference>
-      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
-      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
-      <AssemblyReference>NPOI</AssemblyReference>
-      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
-      <AssemblyReference>System.Memory.Data</AssemblyReference>
-      <AssemblyReference>System.Console</AssemblyReference>
-      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
-      <AssemblyReference>System.Private.Uri</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Open Fidelity Cash Management" sap:VirtualizedContainerService.HintSize="2894,4857.333333333333" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Open Synchrony" sap:VirtualizedContainerService.HintSize="1201,1772" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="ss:SecureString" Name="encryptionKey" />
       <Variable x:TypeArguments="x:String" Name="strFilePath" />
-      <Variable x:TypeArguments="x:String" Name="strFidUsername" />
-      <Variable x:TypeArguments="ss:SecureString" Name="strFidPassword" />
-      <Variable x:TypeArguments="x:Int32" Name="intWaitSeconds" />
-      <Variable x:TypeArguments="x:Int32" Name="intMaxRetry" />
-      <Variable x:TypeArguments="x:Int32" Name="intRetryCount" />
+      <Variable x:TypeArguments="x:String" Name="strSiteUsername" />
+      <Variable x:TypeArguments="ss:SecureString" Name="strSitePassword" />
+      <Variable x:TypeArguments="x:String" Name="strSynchURL" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="intWaitSeconds" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="intMaxRetry" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="intRetryCount" />
     </Sequence.Variables>
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="2894,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Logging into Fidelity&quot;]" />
-    <ui:GetRobotCredential TimeoutMS="{x:Null}" Username="{x:Null}" AssetName="Encryption Key" CacheStrategy="None" DisplayName="Get Encryption" FolderPath="Fidelity YNAB Sync" sap:VirtualizedContainerService.HintSize="2894,176.66666666666666" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[encryptionKey]" />
-    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="File Path" CacheStrategy="None" DisplayName="Get Asset" FolderPath="Fidelity YNAB Sync" sap:VirtualizedContainerService.HintSize="2894,176.66666666666666" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="594,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Logging into Synchrony&quot;]" />
+    <ui:GetRobotCredential TimeoutMS="{x:Null}" Username="{x:Null}" AssetName="Encryption Key" CacheStrategy="None" DisplayName="Get Encryption" FolderPath="Fidelity YNAB Sync" sap:VirtualizedContainerService.HintSize="594,176" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[encryptionKey]" />
+    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="File Path" CacheStrategy="None" DisplayName="Get Asset" FolderPath="Fidelity YNAB Sync" sap:VirtualizedContainerService.HintSize="594,176" sap2010:WorkflowViewState.IdRef="GetRobotAsset_1">
       <ui:GetRobotAsset.Value>
         <OutArgument x:TypeArguments="x:String">[strFilePath]</OutArgument>
       </ui:GetRobotAsset.Value>
     </ui:GetRobotAsset>
-    <l:Get_local_credentials_from_encrypted_text_file DisplayName="Get local credentials from encrypted text file" sap:VirtualizedContainerService.HintSize="2894,334.6666666666667" sap2010:WorkflowViewState.IdRef="Get_local_credentials_from_encrypted_text_file_1" secureEncryptionKey="[encryptionKey]" securePassword="[strFidPassword]" strEncryptedKeyPairFileName="F-Encryption.txt" strFilePath="[strFilePath]" strUserName="[strFidUsername]" />
-    <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="2894,241.33333333333334" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+    <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="Synchrony URL" CacheStrategy="None" DisplayName="Get Asset" FolderPath="Fidelity YNAB Sync" sap:VirtualizedContainerService.HintSize="594,176" sap2010:WorkflowViewState.IdRef="GetRobotAsset_3">
+      <ui:GetRobotAsset.Value>
+        <OutArgument x:TypeArguments="x:String">[strSynchURL]</OutArgument>
+      </ui:GetRobotAsset.Value>
+    </ui:GetRobotAsset>
+    <l:Get_local_credentials_from_encrypted_text_file DisplayName="Get local credentials from encrypted text file" sap:VirtualizedContainerService.HintSize="594,331" sap2010:WorkflowViewState.IdRef="Get_local_credentials_from_encrypted_text_file_1" secureEncryptionKey="[encryptionKey]" securePassword="[strSitePassword]" strEncryptedKeyPairFileName="S-Encryption.txt" strFilePath="[strFilePath]" strUserName="[strSiteUsername]" />
+    <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="594,242" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
       <ui:MultipleAssign.AssignOperations>
         <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
           <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
@@ -158,7 +166,7 @@
           </ui:AssignOperation>
           <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
             <ui:AssignOperation.To>
-              <OutArgument x:TypeArguments="x:Boolean">[blnFidelityAppReady]</OutArgument>
+              <OutArgument x:TypeArguments="x:Boolean">[blnSiteAppReady]</OutArgument>
             </ui:AssignOperation.To>
             <ui:AssignOperation.Value>
               <InArgument x:TypeArguments="x:Boolean">False</InArgument>
@@ -183,27 +191,27 @@
         </scg:List>
       </ui:MultipleAssign.AssignOperations>
     </ui:MultipleAssign>
-    <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[intRetryCount &lt; intMaxRetry AND blnFidelityAppReady = False]" DisplayName="Login Retry loop till the Fidelity app is confirmed opened or too many attempts" sap:VirtualizedContainerService.HintSize="2894,3152.6666666666665" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+    <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="Login Retry loop till the Synchrony app is confirmed opened or too many attempts" sap:VirtualizedContainerService.HintSize="594,271" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
       <ui:InterruptibleWhile.Body>
-        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="2892,3020.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_16">
+        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="568,140" sap2010:WorkflowViewState.IdRef="Sequence_16">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Browser Chrome: Cash Management | Fidelity.com" sap:VirtualizedContainerService.HintSize="2858,2960.6666666666665" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OutUiElement="[uieFidelityApp]" ScopeGuid="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V2" WindowResize="Maximize">
+          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Browser Chrome: Synchrony" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="558,4213" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OutUiElement="[uieSiteApp]" ScopeGuid="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V2" WindowResize="Maximize">
             <uix:NApplicationCard.Body>
               <ActivityAction x:TypeArguments="x:Object">
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                 </ActivityAction.Argument>
-                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="2824,2718.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="556,4041" sap2010:WorkflowViewState.IdRef="Sequence_15">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <Assign sap:VirtualizedContainerService.HintSize="2790,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_1">
+                  <Assign sap:VirtualizedContainerService.HintSize="522,175" sap2010:WorkflowViewState.IdRef="Assign_1">
                     <Assign.To>
                       <OutArgument x:TypeArguments="x:Int32">[intRetryCount]</OutArgument>
                     </Assign.To>
@@ -211,138 +219,156 @@
                       <InArgument x:TypeArguments="x:Int32">[intRetryCount + 1]</InArgument>
                     </Assign.Value>
                   </Assign>
-                  <uix:NCheckState DisplayName="Check to see which login screen we have (passwords ar different)" sap:VirtualizedContainerService.HintSize="2790,1854.6666666666667" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="2" Version="V3">
+                  <uix:NCheckState DisplayName="Check to see which login screen we have (passwords ar different)" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="522,2926" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="30" Version="V3">
                     <uix:NCheckState.IfExists>
-                      <Sequence DisplayName="Normal login Screen" sap:VirtualizedContainerService.HintSize="468,954" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                      <Sequence DisplayName="Normal login Screen" sap:VirtualizedContainerService.HintSize="520,1281" sap2010:WorkflowViewState.IdRef="Sequence_3">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                             <x:Boolean x:Key="IsPinned">False</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Text="[strFidUsername]" Version="V3">
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="DebuggerApi" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Text="[strSiteUsername]" Version="V3">
                           <uix:NTypeInto.Target>
-                            <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/prgw/digital/login/full-page?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="766, 406, 388, 44" CvType="InputBox" DesignTimeRectangle="769, 410, 382, 37" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'INPUT dom-username-input'" FullSelectorArgument="&lt;webctrl id='dom-username-input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='dom-username-input' tag='INPUT' type='text' class='pvd-input__input' aaname=' Username' /&gt;" Guid="fb031f3c-1121-47b5-8a29-058b0b59e52a" InformativeScreenshot="08c971f31964067e8454e28216df89a6.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log in to Fidelity' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable BrowserURL="samsclub.syf.com/accounts/login" CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 472, 278, 52" CvType="InputBox" DesignTimeRectangle="608, 495, 215, 22" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='userId' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='text' class='sc-dGCmGc hjjgNH' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='User ID' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7c1f71c0-fc97-416a-a8d5-2fae9f93755b" InformativeScreenshot="e92751ece3ea76c4dd4c2f2fdd319ce1.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Your Sam&amp;apos;s Club Credit Card Account' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                               <uix:TargetAnchorable.Anchors>
                                 <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                  <uix:Target CvTextArea="768, 383, 79, 14" CvTextArgument="Username" CvType="Text" DesignTimeRectangle="769, 380, 77, 20" ElementType="Text" FriendlyName="'Username'" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='pvd-label__label' aaname=' ' check:innerText='Username' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFEAAAAYCAYAAACC2BGSAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAF/SURBVFhH7ZXBrcMgDECZMVIXqrJKMkozSA8Zwx8INgbsRi3+Nz/JFzBgHk4bwJnGJRrgEg1wiQa4RANcogEu0YAq8VghhADhscFZhoj3BkuaCwts7zLmEC7RAJdowJTE1zON8VjhVeYyuCdGtzeuX/d2fxo/TtgeZe2wvpsrsezNCbDm8VhXV0vOo3tdsR5lGTGeMeZMSBwFpqgSz30R5u9yrv31tTGetFqUmKKK1HPk4E2CDzBG+1A/S8QD+KEceR7lYBEki8Rc9HkZ6qSu2znDHVCiImfIq50m18Y6u4wkDDuRFUoXVqIUJsqKyOPyBcSzPkqstfNPsz3zroPb/UaJ0ksrc6rIO4nlknMSWUf18e8S27VVIi9KbOEYUpdmus9B+SPqmZKID8VrxXOnJdac/qdGgkmsG8nBC9G6oOZ82guLN5EohYFE/Y4xumZqJGaoi/RF8gFC1ykXNZEYwby6b58zIzGhfNa3Ep2vcYkGuEQDXKIBLtEAlzgNwB//HozvtT8CIwAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
+                                  <uix:Target CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 472, 278, 52" CvType="InputBox" DesignTimeRectangle="608, 487, 55, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='sc-fAGzit mkGNs' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='User ID' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='User ID' /&gt;" Guid="f8196d48-ebe7-4b1c-b9b8-b047d2c5066d" SearchSteps="FuzzySelector, CV" />
                                 </scg:List>
                               </uix:TargetAnchorable.Anchors>
                             </uix:TargetAnchorable>
                           </uix:NTypeInto.Target>
                         </uix:NTypeInto>
-                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_2" IsPassword="True" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" SecureText="[strFidPassword]" Version="V3">
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="DebuggerApi" IsPassword="True" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" SecureText="[strSitePassword]" Version="V3">
                           <uix:NTypeInto.Target>
-                            <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/prgw/digital/login/full-page?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvTextArea="1123, 538, 7, 8" CvTextArgument="o" CvType="Text" DesignTimeRectangle="769, 523, 382, 37" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FriendlyName="'INPUT dom-pswd-input'" FullSelectorArgument="&lt;webctrl id='dom-pswd-input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='dom-pswd-input' tag='INPUT' type='password' class='pvd-input__input' aaname=' Password' /&gt;" Guid="31ea5f0e-45d2-4f0d-bc2a-f37de33ee138" InformativeScreenshot="65fde1d0094b68041f6dc1aa21a5df0d.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log in to Fidelity' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
+                            <uix:TargetAnchorable BrowserURL="samsclub.syf.com/accounts/login" CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 583, 278, 53" CvType="InputBox" DesignTimeRectangle="608, 607, 148, 22" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='password' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='password' class='sc-dGCmGc jBnKPx masked' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='Password' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="2158cd32-f88e-4ef8-9c19-0bac59e4a39d" InformativeScreenshot="4fe7bfac77fc7fcbb84ce0d98936f52e.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Your Sam&amp;apos;s Club Credit Card Account' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                               <uix:TargetAnchorable.Anchors>
                                 <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                  <uix:Target CvTextArea="768, 496, 75, 14" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="769, 493, 74, 20" ElementType="Text" FriendlyName="'Password'" FullSelectorArgument="&lt;webctrl class='pvd-label__label' idx='2' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl class='pvd-label__label' type='' tag='LABEL' aaname=' ' check:innerText='Password' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAE4AAAAYCAYAAABUfcv3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHBSURBVFhH7ZXtjcMwCIYzY6QuFGWVdJR0kP7oGD5/gMGAry39U6m8ErqLYzA84HRJIZcCnFMBzqkA51SAcyrAORXgnCJwtz0ty2LafoM9P6jHda0M1usDVppeAldMOv6K3gC3pxOWis4N4F2O9Ivo3ODUujmZwicLDyRb03GHl1m9Id1aDLNRZm5n2sGXf0pUXNFwAnEY/hQTfU8fuEc6LhSkuprgipGfhlaMwGloxcD/fqSVP2fx/b1I3NfBiKIHYzUZ+beY//m/BM62+Q8EwW175LMUJjhOIAn98T08b3v1wwLkFerNGiaMNX4DdFjnZBKH9d5EFzirQJYQMwRlTRyHqCduPGOAAskX/+oHhbUYAq6Vq5xMrBNBVs39ZYNQz79xQhYUNA7nI3hYbC6uxWk5tf/LPpjaPh3USH5G1XeAsw9ACCppEL6XhzdZReNavp7FF4sECGu+tvUvi0eN4vlTbHVVB3Cskf6r+go421rh8z3t/ewjbDejmAaq98/jFmM1TcBxSJZ9fFVVgrlD40+2DY6KtwrUV2SWT58sPhlM6hMg983AVT2rjUTgQm8pwDkV4JwKcE4FOKcCnEsp/QEU8IlmI20m8wAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
+                                  <uix:Target CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 583, 278, 53" CvType="InputBox" DesignTimeRectangle="608, 599, 72, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Password' tag='LABEL' type='' class='sc-fAGzit mkGNs' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Password' /&gt;" Guid="cd888ef7-c3e1-454d-b35a-c52adf8be565" SearchSteps="FuzzySelector, CV" />
                                 </scg:List>
                               </uix:TargetAnchorable.Anchors>
                             </uix:TargetAnchorable>
                           </uix:NTypeInto.Target>
                         </uix:NTypeInto>
-                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log in'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log in'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
                           <uix:NClick.Target>
-                            <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/prgw/digital/login/full-page?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="766, 583, 388, 40" CvTextArea="935, 595, 48, 18" CvTextArgument="Log in" CvType="Button" DesignTimeRectangle="786, 593, 348, 19" DesignTimeScaleFactor="1" FriendlyName="'Log in'" FullSelectorArgument="&lt;webctrl parentid='dom-login-button' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='dom-login-button' tag='DIV' type='' class='pvd-button__contents' aaname='  ' check:innerText='Log in' /&gt;" Guid="2502d704-a40f-478d-a717-d25cfa409c48" InformativeScreenshot="e1026800bbddfa9c348260ecf1922c79.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log in to Fidelity' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                              <uix:TargetAnchorable.Anchors>
-                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                  <uix:Target CvTextArea="768, 333, 76, 28" CvTextArgument="Log in" CvType="Text" DesignTimeRectangle="769, 328, 75, 33" ElementType="Text" FriendlyName="'Log in'" FullSelectorArgument="&lt;webctrl id='dom-login-header' tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl id='dom-login-header' tag='H1' type='' class='pvd-title__heading pvd-title__heading--level-3' aaname='Log in' check:innerText='Log in' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAE8AAAAlCAYAAAADW7S6AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMrSURBVGhD7Zi/a9tAFMf9Z2g1ZDF0aDZrjCBDDV0EWQwZgqcgMpSQoZgsQWQopkPwFEKGgDIElE0dCs6oDIV0S4aCMnjw4MFDBg0dvj0lpx9nnSQr51pKex94i969091X7+7eqQHJq5HiCSDFE0CKJ4AUTwApngBSPAGkeAJI8QSQ4gnAiDe51NFoNKjpsMbU8VZ5cjH40CRzUaB9cuDRx8vinxaPnU8Tgx/UsST+k8xronMgM69WSPEEWK540zvYXwzoGy0otB/lnQZ9dwjnYUYb5TDz4Jyw8Zm2ZWFCwzK5NRMx7Hy8i8Rct+3nvvwHG+aOiubzcwWtjR7M63tkjXxJ4vm4P+/Rl2abumfD+01D5vDJRDWFH8c1QfH87/ux7/0A9lX2+NUjl8wwzVLE8y67xZlCTdm20hv32Ea3jHCBCYrH+opMQf8mLZ+4eL/O0Em+qG3A+jmLvpT/OMJgKzjx4jb6JTtt71SL/UoH5s0kjh+PYH5UIr+y62QuoxRlxFvTMYje62PyrQ816T8YpbJPWLy7r+txjNKF9UgdDB6srbBfYptnieybwdmNfdopp6AgH0gLYxsGnEXVW1g8DcMH+jzCx+hz/NF4mS4o3gT2dtie2KFLn6dh9phGF3Y0EraPYvEWXBEBC4vH75PR42+Il8wo/SKnDM0ZLJu9+cs22NzvqK+QuovHZB5nXwjJzjzC/L6ZYx1eZmZRb/HmsiaIKb3nveBdG1iP+uGbulfyilV38VJZs9bD8Da57FwMd/JP2yCDnT31xa+0oCWL5DWVFNkDWKTP0lQnXoGRwjFEuM4jEwnjSy3LIt6CeMGxLnLDmFx1ue3nrdnWYZyQpbv0UqVS8SivvdtOHRhlbhhtE+4Tjc1jleJVRvBD4FhHK5pMsaX3zdVTvXhPLsw2FYXcUM7I1Y6HP3bQD9sFxsv8FVO5eMx+x1kaSdzDWDyZeQT/pp84qVUY5y45ENhS2yfL2j034ou6Qu63U+qskBrseT7cY23xUmdjHza3EF899TgwCEExbZ3so7epocWcvMEfXQ29g+FzoZx1/auC2oj3FpHiCSDFezXAH17xx5GQfT8qAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                </scg:List>
-                              </uix:TargetAnchorable.Anchors>
-                            </uix:TargetAnchorable>
+                            <uix:TargetAnchorable BrowserURL="samsclub.syf.com/accounts/login" CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 705, 278, 51" CvTextArea="660, 723, 102, 15" CvTextArgument="SECURE LOGIN" CvType="Button" DesignTimeRectangle="564, 707, 275, 48" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='secure-login' tag='BUTTON' /&gt;" Guid="f62f20ec-5ac2-4c36-afb8-79ebbba33560" InformativeScreenshot="02350f21239a3b56458aefafadef1153.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Your Sam&amp;apos;s Club Credit Card Account' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
                           </uix:NClick.Target>
                         </uix:NClick>
-                        <Assign sap:VirtualizedContainerService.HintSize="434,82" sap2010:WorkflowViewState.IdRef="Assign_2">
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Activity'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="synchrony.com/accounts" CVScreenId="a458b519-bb24-4757-88ad-dcc87cc1a57c" CvTextArea="395, 874, 49, 16" CvTextArgument="Activity" CvType="Text" DesignTimeRectangle="377, 827, 87, 80" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='  Activity' tag='BUTTON' /&gt;" Guid="8de057f4-6be9-4b1e-bef3-7158e2fc4637" InformativeScreenshot="fc12431c07b16fe07e7f1cc8589a772d.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Account Manager' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_2">
                           <Assign.To>
-                            <OutArgument x:TypeArguments="x:Boolean">[blnFidelityAppReady]</OutArgument>
+                            <OutArgument x:TypeArguments="x:Boolean">[blnSiteAppReady]</OutArgument>
                           </Assign.To>
                           <Assign.Value>
                             <InArgument x:TypeArguments="x:Boolean">True</InArgument>
                           </Assign.Value>
                         </Assign>
-                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="434,143" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Started new session.  Succesfully logged in with the standard login screen.&quot;]" />
+                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Started new session.  Succesfully logged in with the standard login screen.&quot;]" />
                       </Sequence>
                     </uix:NCheckState.IfExists>
                     <uix:NCheckState.IfNotExists>
-                      <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="2184,1601.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                      <Sequence DisplayName="Target does not appear - Are we already logged in" sap:VirtualizedContainerService.HintSize="520,1300" sap2010:WorkflowViewState.IdRef="Sequence_10">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                             <x:Boolean x:Key="IsPinned">False</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <uix:NCheckState DisplayName="Check for the session time out login screen" sap:VirtualizedContainerService.HintSize="2150,1538.6666666666667" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="2" Version="V3">
+                        <uix:NCheckState DisplayName="Check App State 'Activity'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="486,1030" sap2010:WorkflowViewState.IdRef="NCheckState_11" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V5">
                           <uix:NCheckState.IfExists>
-                            <Sequence DisplayName="Target Appears - Time Out login screen" sap:VirtualizedContainerService.HintSize="468,917.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                            <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,595" sap2010:WorkflowViewState.IdRef="Sequence_38">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Text="[strFidUsername]" Version="V3">
-                                <uix:NTypeInto.Target>
-                                  <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="544, 243, 362, 37" CvType="InputBox" DesignTimeRectangle="544, 244, 360, 34" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'INPUT userId-input'" FullSelectorArgument="&lt;webctrl id='userId-input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='userId-input' tag='INPUT' type='text' class='fs-mask-username fs-nounmask form-control' aaname='Username' /&gt;" Guid="afb30e67-a348-414f-80ce-ab69a84679b1" InformativeScreenshot="4ed7dbe3ea76ad5cf0aa769bd555d5f5.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In to Fidelity Investments' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                    <uix:TargetAnchorable.Anchors>
-                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                        <uix:Target CvTextArea="471, 252, 59, 12" CvTextArgument="Username" CvType="Text" DesignTimeRectangle="383, 244, 146, 24" ElementType="Text" FriendlyName="'Username'" FullSelectorArgument="&lt;webctrl id='fs-userid-label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-userid-label' tag='LABEL' type='' class='col-xs-3 col-sm-2 col-md-3 control-label' aaname='Username' check:innerText='Username' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAcCAYAAACDKkZcAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGqSURBVHhe7ZVbjoMwDEVnT6wLthJ1J/DHJzuouoxK7MHNwyZOoAI043yM7pGikpeTygfzsywLzfNMAPwlEAuYALGACRALmACxgAkQC5gAsYAJEAuYALGACRALmACxgAkQC5gAsVryHmnoOhqmlQc8R2P/AIjVEogFTLgiFvc7bu6ZhiNPt413naMXD78eqe/ib9iz0tj7536kkcf0er+D3BbHtwfPcHw3qTv4uRQ/tIHGd1pKxGfwuvrFgFgtORUrCxF6IkxM++k6LaEknUWozg3r5XmdhrxXxGXRJG5ayzIe3U2EVC8BxGrJVbFUAoUkQK4YqZ8SWyQ5InFkjKWQyhQpq5YWSwQpz9Qy1/FSX/8viNWSU7E8xedOEiny1C0l/atYm5xahCzvTqarYvGd8z24KXEhVlP2b/ahbJFcUcJcXbE0t8T6IvLvKtYeiNUUqRZZgjJ5VcJ0ogshSnHuVSz9LPe5K1Z1ZrUvALGaw4lVTSdEBNrmdVXgBKaWRbonlgjDcfohC3tDrK3PceqKC7GACRALmACxgAkQC5gAsYAJEAuYALGAAUQfPTN12uAXZuwAAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
-                                      </scg:List>
-                                    </uix:TargetAnchorable.Anchors>
-                                  </uix:TargetAnchorable>
-                                </uix:NTypeInto.Target>
-                              </uix:NTypeInto>
-                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_4" IsPassword="True" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" SecureText="[strFidPassword]" Version="V3">
-                                <uix:NTypeInto.Target>
-                                  <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="543, 348, 362, 36" CvType="InputBox" DesignTimeRectangle="544, 350, 360, 34" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FriendlyName="'INPUT password'" FullSelectorArgument="&lt;webctrl id='password' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='form-control' aaname='Password' /&gt;" Guid="5ca72307-23f2-4d5e-99f2-ed8584bf061e" InformativeScreenshot="55edf5b41fe09bee19398aef620140dc.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In to Fidelity Investments' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                    <uix:TargetAnchorable.Anchors>
-                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                        <uix:Target CvTextArea="472, 358, 57, 12" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="383, 350, 146, 24" ElementType="Text" FriendlyName="'Password'" FullSelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' type='' class='col-xs-3 col-sm-2 col-md-3 control-label' aaname='Password' check:innerText='Password' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAcCAYAAACDKkZcAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHDSURBVHhe7ZdbboQwDEW7J9Y1bCViJ/DHJzsYzTJGYg9pHjaJk5SpqpqHdI8U0RDHUPnUoV/Lsth5ni0A/wnEAipALKACxAIqQCygAsQCKkAsoALEAipALKACxAIqQCygAsQCKkCsw3lZ03W2K0Y/rbR+Q54m/A7mSXMHxDocEmt40dzdGbxcvR3fdONuQKwrUItl36Pts661Tv3WyaRwstuJLkc5eC0WuXgWCVDORSyNlHu148Pdexhr/JXeJ39HM0CsC/BBrPCzcVEein2MrrxuFjpbXIuFZem4+HVcvSfFxblfawsYRaHcueAsMcXHZ0Csk6nFah2FomsJYfxg8RgufordCJLE3Gm/n9Me/x7VUZaLKqUNq0JqR7UfYp2APHJ4bEWhIjWLWhx3QjDex6PY009jeC5fjbtyl6xEEc+FWDehcRRm5EeXLHAO3W/mSeLG7yTO0TuRsk4VYkiOP3Ws+o8BYp3KvliiG/yie0V5ipxFoVmEn7619vfXYuEb65Lsi7Wth+G6TOgu3MHyNTdaxeaR5y9E2IQV7yBzJ0kaYnk4h4/Ff4XgKCAWUAFiARUgFlABYgEVIBZQAWIBBaz9BjBVcEjXV5FxAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                      </scg:List>
-                                    </uix:TargetAnchorable.Anchors>
-                                  </uix:TargetAnchorable>
-                                </uix:NTypeInto.Target>
-                              </uix:NTypeInto>
-                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log In'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Activity'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V5">
                                 <uix:NClick.Target>
-                                  <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="542, 416, 78, 38" CvTextArea="556, 425, 51, 22" CvTextArgument="Log In" CvType="Button" DesignTimeRectangle="544, 532, 75, 35" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Log In'" FullSelectorArgument="&lt;webctrl id='fs-login-button' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-login-button' tag='BUTTON' type='submit' class='button-component button--secondary' aaname='Log In' check:text='Log In' /&gt;" Guid="cb4653e6-7399-4463-9c0b-454f2d1e54a7" InformativeScreenshot="cd705dc7bd6e4a1099ab6ac2007277ec.png" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                    <uix:TargetAnchorable.Anchors>
-                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                        <uix:Target CvTextArea="397, 214, 247, 29" CvTextArgument="Session Timeout" CvType="Text" DesignTimeRectangle="398, 212, 555, 36" ElementType="Text" FriendlyName="'Session Timeout'" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='' aaname='Session Timeout' check:innerText='Session Timeout' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAi8AAAAoCAYAAAA2ThrVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAwnSURBVHhe7Z29axtLF8bf/8mVCoPAYEihymosMESkuMJwBYaIQESKawJGF4xIIVwYBYK4EGEIchHWEFwYFDCbwuhCQIGLDIEtAgsGgYsFwXlnpP2Y2Z2ZXVlxyNrPD05haTX7Nd7z7JkzZ/5HAAAAAAA5AuIFAAAAALkC4gUAAAAAuQLiBQAAAAC5AuIFAAAAALkC4gUAAAAAuQLiBQAAAAC5IlW8eM6IBu9a1NgpU3FtjdZ8KzypUOV5i3qnI3I8f+NHgntaD69D/dT1P80pPwZUF+7rKra4Fi4N/gw+q9Pgx2I34P5wL7vUPst5PwQAgCXQixfXpu5uUXJOeitS7dgmd+b/9oED8aI2iJdfjPA/mvt+CAAAS6AWL45FjQ3ZMa2tFWhzu0KVnYWVE9+vUWFvQM4jEDAPSry457Tv31OlPSlE93ijrN7Gt/1PEC+/kgfVDwEAYAkU4kV0Psy29ql/5ZCnEiW3DtnHNWk4qfx27H8JHgKig1x7M/I/Bb8DEC8AgMdKUrx87VIpcFZbbRrd+p8bmF62o9+sNci68b8AuQfi5fcF4gUA8FhJiBfnQ+0OD8QpWS98B8es9fmRZfA+YCBefl8gXgAAj5WEeBm9uZsIWYieIpXD3AcDN2OyjppU296kgr8vPnup9qpHw+upv1EKP0Y0iLWxtr5Jld0mdbLMgJpNaXLRp9ZzOX+nuFWhxkHfeBzLOI3p9ZD6Bw0pdyTLPtheouG7PwfsL8bMpdFpW5r5xa9b482ARveUW7K8eDHnvETtRd+5l/w+xM6JXR879tvpN4s6r6q0ue63v1Ge95n4djo8x17ci60oEX1+L/j1W2LK3HwGHu97QjuL/tuhwVVK379qh79J6zu6fib+j6qsfeVvCAAAD5SEeHE/Rg/M0qFNPzeG4tHkpCHlyKis/JdlSPz1aPxOzrNR2nqF2p81zsE5p/1tIRFVY8UXfZoohs0yiZfpiHqps7UKVHmtO1dZvDj8mLfE38atSI2Pjv/bn8e9ipfvDg1eGK4Ru4edK94D2T1/W41EasLKzGEbeioTfcPDiuH33ApUfTuiqSnhfOaQ9TqtHdZvdns00ulSiBcAAFiZZM7L9z5Vwwdhgervx+YHemY89tAtCw9Z5rhfsjfVC5vsy+H8TbYqREB0M5emn5qR89ioUvOwT9Ylb8Om4WmHmk9FZ1il/nf/hwGzMXVDEVCgzT1eq2Y4/719abE383r0Zs+s8HdSwKWKl9sRtUWhwZxwdJyKfSjPVRABO3Wq++0VntSpdWJF5yuJsDJ1v/k//0ncn3gpUXnLP3Z+H48GNFSdU6lDvWO/3wjb2Wc9ebv1Ftkq/cIEx2BPvEZFqh3o70WZnaNSBinb6Wn7rzZf7CeIl+l/fJ82WUyQBd9XDhd9gtsEOWcAgAdOUrxwkXEkigxm65tU5SHxywm5GRJ4VUiiY71O/f8ULoI7COFNPDlziQmPkt9GqU228u1WFkmlY7kNfhzBd/UTTaTCGVA9dGjJBGSzeJnS+cvIyRX2+jRWHac7pJYgcMpHcacpigBuGiE5m5ItnK9KbK3C/YmXhSmF261N7eA+B9s96yajGTFBoRrmHL8V+vJWi4YqvTC1qRMKoQI1PyVvWKId1VDV7YT6wvEU9ix2NWL8BPESkPY9AAA8VBTihcEd4pEhPD7PNWhT/2xMThYxw6MdoTMqUfuLwb1KkZGYcBALqpkcqceEAc9/2alQgw8F+B9zopB70rGKTN5X5vkQPIfGikVvjE5DnK3FBZbp+kgiKX48MfHywpLOQ+LGokaw3XqHskiMrNyveNHPTOPXP9quSv1r/4sY3udWuF0pLnbF68KPxTSqdnNOzeBelLo0FgXVMu1IUTfW1+PDWRAvAACwMmrx4sMTJNt7QkKsxopbDepeTPTDS+yBHbZhcsI+07NG2Lb0UHatSLw87dNEtz8Do6PoDfuus6JMTmP8thR+1zhLO1O2/XG0fVWKBMnixXys7I1/J9i2nR/xcjDUR4m+RE4+TFhWwQRgLdgudnzivuIROBXRvShIeSNitC5LO2L/TUTCIF4AAGBljOIlxHNpcjmgzquasrJuYIXttjIsL75F1z5kSCq97lMlaFdycA71n4r7a1Iva/THx7tsCWKsSLU3A7KvXXURPg16p+HQ4I+g7aTjVvJNiNS8PBeEnSgCaua3fWnb/IgXY18QnLxxv9ponEfDA/9zZu0v/scGxChO5f3E/5TIPgzakUWNluk5Nf125lEc/+M5EC8AALAy2cRLDG/q0PiCixlh2mpgG/t0HhsKiB7+a9T4Z5FUaLSzdiRedvoUuRG2b/bwLwffCVbcqs2TOVOFSCLx0jc+zPS8lWkoTO80RtQO28woIkRHJ52rLAIso2/Kp3gxOtyVxYsoJCvUPlP0s7j9E0VMItFsPh814jBpi4Zi6AXiBQAAVuZO4kWC10vhYkMQMXKoXHz438WSztj90qWaIQLEhUjdVPvkdkKDlCmvxadN6mmGwjKJl/gbtxad4FlGkORTvBijISuLF/G63sHCoSrxfJp0nj4SyDBcA4gXAABYmdXFS8DXrhARER/y4oP8LqZxxjOPnK8W9YxDWWVq6Wq9cG4mZPOib2Khu5jx2ULxWi8QLyYMjpshiRfTEAzEC8QLAABokMSL+2l/PkOHi4FMuSkS4gO7JNQbEXMPKtpZI6vi/eBCpEPNZzEhss4cTpa6F950LoZ4Bda4GIpP2c4kXrKKCDEJWUpMXUaQLLPtcuRXvIhJzLGhm6Uwn4+aEXXCSGTsfkC8AADAykjiRUxYzDIrKE6U2yKKF3kGzi9Z9+jGlorE1T8u+WCfeTT5UI9EUGz6sd5piHkWaUm2Pv92ov1oE3YhXrRoxQuvt+N/vqJoFnO2siT+SoJ0hYTdtHXGIF4AAI8VedhIqmehr62hRKrlIofXxRk+mYqo8VopG+VFnZZ3UZ0W56I7X4uosrWZOutD+WCfjmhw2KQaa3dzzzD9do4+imJyGvczVRriRYtWvLD+clIN25CvrRo+xZmvUVTZqdH+p2j7+5oqXTgyXU95thTECwAARMRyXjyy/xZm4ugqiSaIlf6PR208m1phGD2thL1LljAbSHQ6UkEy5qhMIkh6aw0jL+JQQsoQwMyOxEvmyAvjzkXq4ksZQLxk2q9BvEhLXaQNH3oj6oTRugK1LoXedecidbF2OOLUeFP9GmmfEC8AACCSTNj9YQkOlRmfuXM8pImrkAozj9zrIXWlBQjVERu+4GM4PLLR0CwPMKWRuAAfc/4jcbOYCNIm4xrK+4tv46pk3AXmJQbMTuM+lgeAeNFiEi/8PgpLXejqEPHp89ZfgvhWiIqftjzAjImbsG+WqHWhOKDpiLrP5On8SnEiFPJbPkcNAADyS1K8MLyvXaqKAiYwv+T+3JQzdMpSuF2COYhz0UGwt1K+KGLfr79hnbSo/kR8YKtXCpZEkN9GuLDixYB6sYX2qkKxsTnSGzaz2OKO1klbXtxxnTmqzLONfJZemFEloiBeMu3XKF4Yt+OYECgu1unSLai4romsJOoDpS3MyPqNomtwJu8jAc37cLRAqdw3ynv1sN6Rsp+JUZz1KnX8/yUszAgAeOgoxcsc16ZuhqUBAits79PgW0qOx8wl+7hGRcXvJduoUe9fXVseTU4a6W1w5/JurB5acofUllZjVhs/p3OFI0sVLxzmNHtSREplzHG9tpSrZ8siAOJFS5p44WSo68ON3+/4OlYSXIBnaKe420suIimSEPJxY/3icEgujyD6nyn72WwiVZwOTNsnAQDggaAXLz6eM15EI3YrVJEiIwXa3K5Q46BP1ldnqfL69GM0f1OtidEbHtXZbVLndERulrZ4G+9a1NgpC0KGH9Oi0q62QF0AL6530af2q5p8XjxRmFfaNazVlEm8+Eyvh/NaNOI+gmrAI0cprXwgXjLtN4t48eH3gk+Fr2wJojLD/Y7jOazvvZHb4Ym+/H9heJ0i4AXcqwG1ny9KEwTHUnvVISt4CRDOTS+SmTA7iNU6ynSfAAAgv6SKFwAAAACA3wmIFwAAAADkCogXAAAAAOQKiBcAAAAA5AqIFwAAAADkCogXAAAAAOQKiBcAAAAA5AqIFwAAAADkCogXAAAAAOQIov8DY7HkynOqbo4AAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
-                                      </scg:List>
-                                    </uix:TargetAnchorable.Anchors>
-                                  </uix:TargetAnchorable>
+                                  <uix:TargetAnchorable BrowserURL="synchrony.com/accounts" CVScreenId="a458b519-bb24-4757-88ad-dcc87cc1a57c" CvTextArea="395, 874, 49, 16" CvTextArgument="Activity" CvType="Text" DesignTimeRectangle="377, 827, 87, 80" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='  Activity' tag='BUTTON' /&gt;" Guid="8de057f4-6be9-4b1e-bef3-7158e2fc4637" InformativeScreenshot="fc12431c07b16fe07e7f1cc8589a772d.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Account Manager' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
                                 </uix:NClick.Target>
                               </uix:NClick>
-                              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="434,143" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Started new session.  Succesfully logged in with the Session Timeout login screen.&quot;]" />
-                              <Assign sap:VirtualizedContainerService.HintSize="434,82" sap2010:WorkflowViewState.IdRef="Assign_3">
+                              <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_9">
                                 <Assign.To>
-                                  <OutArgument x:TypeArguments="x:Boolean">[blnFidelityAppReady]</OutArgument>
+                                  <OutArgument x:TypeArguments="x:Boolean">[blnSiteAppReady]</OutArgument>
                                 </Assign.To>
                                 <Assign.Value>
                                   <InArgument x:TypeArguments="x:Boolean">True</InArgument>
                                 </Assign.Value>
                               </Assign>
+                              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Already logged in.  Opened Activity window and ready to proceed.&quot;]" />
                             </Sequence>
                           </uix:NCheckState.IfExists>
                           <uix:NCheckState.IfNotExists>
-                            <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="1628,1292" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                            <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_39">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <uix:NCheckState DisplayName="Is the app already open" sap:VirtualizedContainerService.HintSize="1566,1177" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="30" Version="V3">
+                            </Sequence>
+                          </uix:NCheckState.IfNotExists>
+                          <uix:NCheckState.Target>
+                            <uix:TargetAnchorable BrowserURL="synchrony.com/accounts" CVScreenId="dc664c43-d69c-470e-b8cd-7cbcfb11a01a" CvTextArea="395, 873, 49, 16" CvTextArgument="Activity" CvType="Text" DesignTimeRectangle="377, 827, 87, 80" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='  Activity' tag='BUTTON' /&gt;" Guid="64044bbf-e08d-4c76-9161-b6f3d01c0c5d" InformativeScreenshot="c83bbed66987624eb82a6cf84849e7e4.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Account Manager' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NCheckState.Target>
+                        </uix:NCheckState>
+                        <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="486,210" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                          <ui:CommentOut.Body>
+                            <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NCheckState DisplayName="Check for the session time out login screen" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="2" Version="V3">
                                 <uix:NCheckState.IfExists>
-                                  <Sequence DisplayName="App is already open" sap:VirtualizedContainerService.HintSize="496,380" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                  <Sequence DisplayName="Target Appears - Time Out login screen" sap:VirtualizedContainerService.HintSize="530,1087" sap2010:WorkflowViewState.IdRef="Sequence_4">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="434,143" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Found active session.  Login not required.&quot;]" />
-                                    <Assign sap:VirtualizedContainerService.HintSize="434,82" sap2010:WorkflowViewState.IdRef="Assign_4">
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Text="[strSiteUsername]" Version="V3">
+                                      <uix:NTypeInto.Target>
+                                        <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="544, 243, 362, 37" CvType="InputBox" DesignTimeRectangle="544, 244, 360, 34" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='userId-input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='userId-input' tag='INPUT' type='text' class='fs-mask-username fs-nounmask form-control' aaname='Username' /&gt;" Guid="afb30e67-a348-414f-80ce-ab69a84679b1" InformativeScreenshot="4ed7dbe3ea76ad5cf0aa769bd555d5f5.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In to Fidelity Investments' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target CvTextArea="471, 252, 59, 12" CvTextArgument="Username" CvType="Text" DesignTimeRectangle="383, 244, 146, 24" ElementType="Text" FullSelectorArgument="&lt;webctrl id='fs-userid-label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-userid-label' tag='LABEL' type='' class='col-xs-3 col-sm-2 col-md-3 control-label' aaname='Username' check:innerText='Username' /&gt;" Guid="a33eb998-267a-4766-b6fc-324abf17672d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAcCAYAAACDKkZcAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGqSURBVHhe7ZVbjoMwDEVnT6wLthJ1J/DHJzuouoxK7MHNwyZOoAI043yM7pGikpeTygfzsywLzfNMAPwlEAuYALGACRALmACxgAkQC5gAsYAJEAuYALGACRALmACxgAkQC5gAsVryHmnoOhqmlQc8R2P/AIjVEogFTLgiFvc7bu6ZhiNPt413naMXD78eqe/ib9iz0tj7536kkcf0er+D3BbHtwfPcHw3qTv4uRQ/tIHGd1pKxGfwuvrFgFgtORUrCxF6IkxM++k6LaEknUWozg3r5XmdhrxXxGXRJG5ayzIe3U2EVC8BxGrJVbFUAoUkQK4YqZ8SWyQ5InFkjKWQyhQpq5YWSwQpz9Qy1/FSX/8viNWSU7E8xedOEiny1C0l/atYm5xahCzvTqarYvGd8z24KXEhVlP2b/ahbJFcUcJcXbE0t8T6IvLvKtYeiNUUqRZZgjJ5VcJ0ogshSnHuVSz9LPe5K1Z1ZrUvALGaw4lVTSdEBNrmdVXgBKaWRbonlgjDcfohC3tDrK3PceqKC7GACRALmACxgAkQC5gAsYAJEAuYALGAAUQfPTN12uAXZuwAAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NTypeInto.Target>
+                                    </uix:NTypeInto>
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_4" IsPassword="True" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" SecureText="[strSitePassword]" Version="V3">
+                                      <uix:NTypeInto.Target>
+                                        <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="543, 348, 362, 36" CvType="InputBox" DesignTimeRectangle="544, 350, 360, 34" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='password' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='form-control' aaname='Password' /&gt;" Guid="5ca72307-23f2-4d5e-99f2-ed8584bf061e" InformativeScreenshot="55edf5b41fe09bee19398aef620140dc.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In to Fidelity Investments' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target CvTextArea="472, 358, 57, 12" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="383, 350, 146, 24" ElementType="Text" FullSelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' type='' class='col-xs-3 col-sm-2 col-md-3 control-label' aaname='Password' check:innerText='Password' /&gt;" Guid="b22b5950-18dd-44d4-bc18-b6d1f7a41c78" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAcCAYAAACDKkZcAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHDSURBVHhe7ZdbboQwDEW7J9Y1bCViJ/DHJzsYzTJGYg9pHjaJk5SpqpqHdI8U0RDHUPnUoV/Lsth5ni0A/wnEAipALKACxAIqQCygAsQCKkAsoALEAipALKACxAIqQCygAsQCKkCsw3lZ03W2K0Y/rbR+Q54m/A7mSXMHxDocEmt40dzdGbxcvR3fdONuQKwrUItl36Pts661Tv3WyaRwstuJLkc5eC0WuXgWCVDORSyNlHu148Pdexhr/JXeJ39HM0CsC/BBrPCzcVEein2MrrxuFjpbXIuFZem4+HVcvSfFxblfawsYRaHcueAsMcXHZ0Csk6nFah2FomsJYfxg8RgufordCJLE3Gm/n9Me/x7VUZaLKqUNq0JqR7UfYp2APHJ4bEWhIjWLWhx3QjDex6PY009jeC5fjbtyl6xEEc+FWDehcRRm5EeXLHAO3W/mSeLG7yTO0TuRsk4VYkiOP3Ws+o8BYp3KvliiG/yie0V5ipxFoVmEn7619vfXYuEb65Lsi7Wth+G6TOgu3MHyNTdaxeaR5y9E2IQV7yBzJ0kaYnk4h4/Ff4XgKCAWUAFiARUgFlABYgEVIBZQAWIBBaz9BjBVcEjXV5FxAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NTypeInto.Target>
+                                    </uix:NTypeInto>
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log In'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
+                                      <uix:NClick.Target>
+                                        <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="542, 416, 78, 38" CvTextArea="556, 425, 51, 22" CvTextArgument="Log In" CvType="Button" DesignTimeRectangle="544, 532, 75, 35" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='fs-login-button' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-login-button' tag='BUTTON' type='submit' class='button-component button--secondary' aaname='Log In' check:text='Log In' /&gt;" Guid="cb4653e6-7399-4463-9c0b-454f2d1e54a7" InformativeScreenshot="cd705dc7bd6e4a1099ab6ac2007277ec.png" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target CvTextArea="397, 214, 247, 29" CvTextArgument="Session Timeout" CvType="Text" DesignTimeRectangle="398, 212, 555, 36" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='' aaname='Session Timeout' check:innerText='Session Timeout' /&gt;" Guid="d4536c5f-acbf-46b2-bd80-380058deecdb" ImageBase64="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" SearchSteps="FuzzySelector, CV" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NClick.Target>
+                                    </uix:NClick>
+                                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Started new session.  Succesfully logged in with the Session Timeout login screen.&quot;]" />
+                                    <Assign sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_3">
                                       <Assign.To>
-                                        <OutArgument x:TypeArguments="x:Boolean">[blnFidelityAppReady]</OutArgument>
+                                        <OutArgument x:TypeArguments="x:Boolean">[blnSiteAppReady]</OutArgument>
                                       </Assign.To>
                                       <Assign.Value>
                                         <InArgument x:TypeArguments="x:Boolean">True</InArgument>
@@ -351,51 +377,89 @@
                                   </Sequence>
                                 </uix:NCheckState.IfExists>
                                 <uix:NCheckState.IfNotExists>
-                                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="1016,960" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="530,2252" sap2010:WorkflowViewState.IdRef="Sequence_9">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <uix:NCheckState DisplayName="If the app log out is presented, push it to log out and start over." sap:VirtualizedContainerService.HintSize="954,845" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
+                                    <uix:NCheckState DisplayName="Is the app already open" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="496,2192" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="30" Version="V3">
                                       <uix:NCheckState.IfExists>
-                                        <Sequence DisplayName="Target appears - Log out of Fidelity, kill chrome and start over." sap:VirtualizedContainerService.HintSize="450,628" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                        <Sequence DisplayName="App is already open" sap:VirtualizedContainerService.HintSize="494,401" sap2010:WorkflowViewState.IdRef="Sequence_5">
                                           <sap:WorkflowViewStateService.ViewState>
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                             </scg:Dictionary>
                                           </sap:WorkflowViewStateService.ViewState>
-                                          <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="5" DisplayName="Click 'Log Out'" sap:VirtualizedContainerService.HintSize="388,157" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
-                                            <uix:NClick.Target>
-                                              <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z20746241" DesignTimeRectangle="628, 151, 54, 14" DesignTimeScaleFactor="1" ElementType="Text" FriendlyName="'Log Out'" FullSelectorArgument="&lt;webctrl aaname='Log Out' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Log Out' tag='A' type='' class='' check:innerText='LOG OUT' /&gt;" Guid="c7554865-5f25-48c8-ba8b-263d057aec48" ImageBase64="" InformativeScreenshot="c59c23af121d27b03555e217fa407305.png" ScopeSelectorArgument="&lt;html app='chrome.exe' omit:title='Cash Management | Fidelity.com' /&gt;" SearchSteps="FuzzySelector" Version="V2" Visibility="Interactive">
-                                                <uix:TargetAnchorable.Anchors>
-                                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                                    <uix:Target DesignTimeRectangle="22, 138, 130, 43" ElementType="Text" FriendlyName="'Fidelity.com Home'" FullSelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' type='' class='' check:innerText='Fidelity.com Home' /&gt;" SearchSteps="FuzzySelector" />
-                                                  </scg:List>
-                                                </uix:TargetAnchorable.Anchors>
-                                              </uix:TargetAnchorable>
-                                            </uix:NClick.Target>
-                                          </uix:NClick>
-                                          <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="388,133" sap2010:WorkflowViewState.IdRef="KillProcess_2" ProcessName="chrome.exe" />
-                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="388,143" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Fidelity not responding as expected!  Not seeing the login prompt or the Cash Management window.  However, we do see the logout option so we'll log out and try again.&quot;]" />
+                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Found active session.  Login not required.&quot;]" />
+                                          <Assign sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_4">
+                                            <Assign.To>
+                                              <OutArgument x:TypeArguments="x:Boolean">[blnSiteAppReady]</OutArgument>
+                                            </Assign.To>
+                                            <Assign.Value>
+                                              <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+                                            </Assign.Value>
+                                          </Assign>
                                         </Sequence>
                                       </uix:NCheckState.IfExists>
                                       <uix:NCheckState.IfNotExists>
-                                        <Sequence DisplayName="Kill Chrome and start over" sap:VirtualizedContainerService.HintSize="450,431" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="494,1455" sap2010:WorkflowViewState.IdRef="Sequence_8">
                                           <sap:WorkflowViewStateService.ViewState>
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                             </scg:Dictionary>
                                           </sap:WorkflowViewStateService.ViewState>
-                                          <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="388,133" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="chrome.exe" />
-                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="388,143" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Fidelity not responding as expected!  Not seeing the login prompt, the Cash Management window or the log out option.  Will kill the browser and try again.&quot;]" />
+                                          <uix:NCheckState DisplayName="If the app log out is presented, push it to log out and start over." HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="460,1395" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
+                                            <uix:NCheckState.IfExists>
+                                              <Sequence DisplayName="Target appears - Log out of Fidelity, kill chrome and start over." sap:VirtualizedContainerService.HintSize="450,628" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                                <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="5" DisplayName="Click 'Log Out'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="388,157" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
+                                                  <uix:NClick.Target>
+                                                    <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z20746241" DesignTimeRectangle="628, 151, 54, 14" DesignTimeScaleFactor="1" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Log Out' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Log Out' tag='A' type='' class='' check:innerText='LOG OUT' /&gt;" Guid="c7554865-5f25-48c8-ba8b-263d057aec48" ImageBase64="" InformativeScreenshot="c59c23af121d27b03555e217fa407305.png" ScopeSelectorArgument="&lt;html app='chrome.exe' omit:title='Cash Management | Fidelity.com' /&gt;" SearchSteps="FuzzySelector" Version="V2">
+                                                      <uix:TargetAnchorable.Anchors>
+                                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                          <uix:Target DesignTimeRectangle="22, 138, 130, 43" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' type='' class='' check:innerText='Fidelity.com Home' /&gt;" Guid="e77d7e72-5b6e-4644-8450-c9bdecd774ab" SearchSteps="FuzzySelector" />
+                                                        </scg:List>
+                                                      </uix:TargetAnchorable.Anchors>
+                                                    </uix:TargetAnchorable>
+                                                  </uix:NClick.Target>
+                                                </uix:NClick>
+                                                <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="388,133" sap2010:WorkflowViewState.IdRef="KillProcess_2" ProcessName="chrome.exe" />
+                                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="388,143" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Fidelity not responding as expected!  Not seeing the login prompt or the Cash Management window.  However, we do see the logout option so we'll log out and try again.&quot;]" />
+                                              </Sequence>
+                                            </uix:NCheckState.IfExists>
+                                            <uix:NCheckState.IfNotExists>
+                                              <Sequence DisplayName="Kill Chrome and start over" sap:VirtualizedContainerService.HintSize="450,431" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                                <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="388,133" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="chrome.exe" />
+                                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="388,143" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Fidelity not responding as expected!  Not seeing the login prompt, the Cash Management window or the log out option.  Will kill the browser and try again.&quot;]" />
+                                              </Sequence>
+                                            </uix:NCheckState.IfNotExists>
+                                            <uix:NCheckState.Target>
+                                              <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/portfolio/summary" CvTextArea="626, 148, 57, 11" CvTextArgument="LOG OUT" CvType="Text" DesignTimeRectangle="628, 151, 54, 14" DesignTimeScaleFactor="1" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Log Out' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Log Out' tag='A' type='' class='' check:text='Log Out' /&gt;" Guid="a1b7ddc8-6e30-4ffb-b686-e26483caff2c" InformativeScreenshot="5830d5949fcd681f78f2b30669f3a7df.png" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2">
+                                                <uix:TargetAnchorable.Anchors>
+                                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                    <uix:Target CvTextArea="22, 139, 129, 33" CvTextArgument="Fidelity" CvType="Text" DesignTimeRectangle="22, 138, 130, 43" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' type='' class='' check:innerText='Fidelity.com Home' /&gt;" Guid="47beab89-1080-4a2f-9239-951cfb83fe33" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAIYAAAAvCAYAAAAmarK3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAmgSURBVHhe7VuJVxZVFOd/6bTv2aZZVuYx02yzXNLKyjS1sk65ZIuZuZC476ggoKKpqLjhhhuKhAoCAoq4g7iAGyIITt/ved8038yd9z6+D46Hc97P8zuH8+be++abufPeXZ5RTw2/zzI0dDOq1aj7LUNDN6OeG/OAZWjoZtTzYx+0DA3djHp+XOAPQ0MXjWMYsjSOYcjSOIYhS+MYhixDdozp6X9bsbunh83BS/sKO+/NfoO9LvlzyhDP3Dr+8E9/1pZkj9jOrF6kfHd2e2tewL6KUvb31KHsvUl2nvFKkO17zZAco8uMdlak+GnlIGFr9s7JNMJj2vZoz/w6Fp0vIG0euH9OL1KO2/gbzcAjMXOBkHth3EPW9VvXaNSL2vpaq2304x7795IhOUZ02mj6CeGhrr7OemXik8JW7tmDNMqjsV93x6ltSJPHqcsnWL2m4LaiTTQLj2+TvxBy/RJ70QiP/ScyPLbvNUNyjN3H0uknhIfM0j3CzuuTnrXuBP754cK18565dfxt7Y+kzSP53wRWrymoWgXqAqvAi+MfFnLxe+fQKA+5SuqeT2X1paD5m5Nax3hx/CPWzbqbdGvhYeLmP4WtX9b8QCM8Vh5c6plfxw15q0mbx5Bl/Vi9SDlgcR+agceeknRb9mhFIY3y+HjBO0JuRMp3NMIjNXelbbO5qXWMQUs/o9sKH80ZWOEr8kNz7t0LM2bTLDwmbR3L6qmIF6/CyNXfs3rNQa1jJAUCKBVmpsewehwHLO4tvjSevVmdnvO7WKPXj7Dm7ppqjV433Ppw7puOa2/TXfDYV7o7yJZku5inra+XfGLNSJ9orTi4xNp5dKt14FSW4OYj6wNzTROZTtu/n2D1wYKyXJqFR4/YLkKu07SXmN/6P9+f08G2efH6BdLmMXTlYKHzTSB2geMhoHfbA79M6GHblOyfpHr2fUSA7JTXOkbJhaN0Wzw+i+/G6rnZbW5H0uBRUHY4SB4OgNiEw+Gzh6yBSz61pm4bTyM83F/tqzHPWIv3L7TqG+pJQg3EEIhhnDbATtPbkgSPs1WnbVnMp8KYDSOFHLaTpgIcTM4PfpX0MV3hsTF/bZA8qHSMjlNbkyoPxB5uT/NjzJYxpMVj/p6ZtuywVYPFNqBCw50G8QJU+GheJ9smHrxq21HBHaeMSh1KV3isOpRsy5ZePEajPPCMIYeVt6lw/mqZPT+YUbKDrngB5+8w5YUgeVDpGPBmFXYUb2H1OGYc30laPOTy13vhu1bt7Vs0Gj7KHQ8HW87Vmit0pfE4U3XKtgXqAt4RKd8KOV39B6uxtHnwdBaNRo5zVWdsu9iKVfhj3TBb1kmlY2wrVOfpOhyrKBJ2EACqVgB4rVx5/LaPxiLl0DJh76Xox5QrS9mVs1bCvlirsDyfRnh0nfWa/Vwu3bhIozzaT35OyI3d+CuN8ED8BrnXJrUSK6AfqmtveCqllxX3cLrypH2vmwpSadQLxFRSzk1fx9BV60LBon3zhK1vkj+nER5bCzcKuV4LutIIDzy8nDMHrGs1V2nEH7LSilK+H8qvnLMDzD6BlUqFzxd9JOT6LvqQRngcOv2vkAO3F22mUR7I+CCHrVOF7UVptk1JBNZ+OHGpRMi8M+t1X4fDh4qSvtuupK9j9EvsSSbCh8w0lmTF0QiPP9f/LOTwlaswftPvQg5B5MXrFTTqBR4GZNpMeFS5hWClkL/307gPaJRH15mvCjldSR/ZE+R09R9cgwxkV+csp1Ee8vk4uT4vha56UXKhWMj8cyCJRryYuUOdTfo6xoKMWWQiPNTU1dg/HB6sAgIwyKpWgqqbleJFw56uQoj9GnLI+5sCyGJkFRPLrwpfJHQXcrpMANVkyIEV18pplIcMUJ3EauyHovICoYNWBIfjgYC49YS778aPvo5xpDyPzISH9OLNwo4+ALvr3Yj8VUDaJ+9NV0GVtZVdR7fRSGTIL8sV9uCQKlRVV9r3GKcpg6P/BDldcIgGobTpJFJxP+B+/Qpw+KD6xL3H2nSSdQzdFwlPRFDH6bqp60DK5Vy33ciGFKgKqADEC/giIi3lSyzPThLzDg9kGyqkFayz7zHUji/6JCpg5ZY2nVR9HJgbASuHUHtHrGPoGlN7j+/y6PgRKa0KqEBCDl6uwtu0x+uC4srqy0IOhTcVcFaCqwBylC9RFwPJWEBX/3FmDVkn9tIoD7k1uYkCX2OBLQtVX86em6xjbMhfQ6Z4yKaYjqEGYHjZfvuhBIJh2NQFxesOpwi5kavV281b01+27zNmy1+edFASwaaUQ31ABRmgjkodRiM8lmUnCjm8JFWaiszBLxboHtuZpEIHskPOFkfWMfDVqYBTWJyem8hKVEAMADlU3nRAAIhUUJeqwiFgU1cul2kqzn+oIIPEXpq+THFFoZADsaWoMGT5V0IO26MKWBllAO9mKM/MCS7lVdHjGJ/EvU+meDTm4Ev8vrmkxWPCplFCTtcMCxWIixAfwWZ02h80ygNOhhXh5OVSGuGBrQT2pmgcTRardFuds+OLJp4OuD9kQlzL/XbDbZJS42ZttfXmtDYefRU9jqHL05dmxQfJq1h8/ghp8ZB7NzqMTQGZPYBNUYeRNQkQcZUKMjjuG68ugDlPa6lSTjfQBZZ6kro0VwIJQP9A+pwWCNrRNxmcfPf8rYoex8g5k03meMhDvTrqAjDnyoMawa3bNXTFH7rGGlYA5z2gJB8uZNUWRAbWcMe/I+s8rYWWvQpYeaRdXcnciR9XDLT1JHVlfCDvXI6QRasBRwrQSc0+td8u2/sxyDHaTXxK+QBQtAo1TUVzRgV32qTKywFE7/hqVJBla0m07nXHBtxAGRuBndPO98v701UeewJfoZTFkQAVnLZRsMMKogPeCSq5Uk8Sp8RUQFyG4w7YunB+BM6RWbrbOnnpuOc3uhnkGKitOyNyN7nSrB8RYHE2JBFXuHWQJsPDkYMjY8kP/L02d4Xd90C3l7MlKRtxbuKQCuok2SczgxpgOGOKpTUxc76w7WzTO4lilYrOcx9Ig7l7A51bkyRWGjgeinKcDihjMTe3FG6gX8IDulI2ITNWVDzzynJECd5ph6NnKzFsGURHVpWhYat2ru74aPCB4TScbC2oaByjBRG9H6wCaA+om4j1IgjmbIRK4xgtiLr6ksScnVNY/cbQOEYLYahnQhEzyQwpEhrHaCGctWMSvXp/oHkmK7qR0jhGCyFXX0KfBUUuZFvozzTl/6ExjmHI0jiGIUvjGIYsjWMYsjSOYcjSOIYhS+MYhiyNYxgyfND6D9UDjoISkMVyAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
+                                                  </scg:List>
+                                                </uix:TargetAnchorable.Anchors>
+                                              </uix:TargetAnchorable>
+                                            </uix:NCheckState.Target>
+                                          </uix:NCheckState>
                                         </Sequence>
                                       </uix:NCheckState.IfNotExists>
                                       <uix:NCheckState.Target>
-                                        <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/portfolio/summary" CvTextArea="626, 148, 57, 11" CvTextArgument="LOG OUT" CvType="Text" DesignTimeRectangle="628, 151, 54, 14" DesignTimeScaleFactor="1" ElementType="Text" FriendlyName="'Log Out'" FullSelectorArgument="&lt;webctrl aaname='Log Out' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Log Out' tag='A' type='' class='' check:text='Log Out' /&gt;" Guid="a1b7ddc8-6e30-4ffb-b686-e26483caff2c" InformativeScreenshot="5830d5949fcd681f78f2b30669f3a7df.png" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
+                                        <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" DesignTimeRectangle="304, 483, 328, 79" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='' class='pvd-tile__tile selected-account-card' aaname='Checking * Z06832372' check:innerText='Checking&amp;#xD;&amp;#xA;*&amp;#xD;&amp;#xA;Z06832372' /&gt;" Guid="2abfc20b-fdd2-467e-a02d-e2c617bf6fc6" InformativeScreenshot="6ecbd052e95383b9f1588bca23dd115c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" SearchSteps="FuzzySelector" Version="V2">
                                           <uix:TargetAnchorable.Anchors>
                                             <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                              <uix:Target CvTextArea="22, 139, 129, 33" CvTextArgument="Fidelity" CvType="Text" DesignTimeRectangle="22, 138, 130, 43" ElementType="Text" FriendlyName="'Fidelity.com Home'" FullSelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' type='' class='' check:innerText='Fidelity.com Home' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, CV" />
+                                              <uix:Target CvTextArea="302, 439, 91, 18" CvTextArgument="Accounts" CvType="Text" DesignTimeRectangle="304, 435, 295, 32" ElementType="Text" FullSelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' type='' class='' aaname='Accounts' check:innerText='Accounts' /&gt;" Guid="2af73cc3-d382-4860-94a5-df6646831a05" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAASsAAAAkCAYAAADRhRzVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAATbSURBVHhe7du9SyNbGAbw+TOmDGwj3EK7pFTYwrDFDdgIFpJKhi0uwxYSbhGGW0jYYglbBbtJIcRiyRYLsRHGQhiLC1oIY7EwhcUUFlNYpHnuOfORzMQTJxu9uoNP8QPJvJlzIszDe05OtPF4DCKi3x3DiohKgWFFRKXAsCKiUmBYEVEpMKyIqBQYVkRUCgwrIiqFx8Pquoe6pkHb7MFTXScieiGPhpV7sAZNhpW2hs6FuoaI6CXMD6twhJauYe2fLqxVDfr+CKGq7o3x+w0R3g3YP9XXiej/MTesguOmeCibGNyO4R3WJ3+rat8ShhXR65gTVh56m5lu6m4EU3RZ9UNPUfu2MKyIXocyrMKTFvSZfapo/2q1AzdTNyu8GaK710DtndznEmH3Rx3GlyG8YLY2gNu30FxfEePI2gpquxbsM3+mToTDSRfGVg2VqE5DpdoQ9xzBv8/Xjcc+7C1Rs2XDz70ec9ry/Rac7OvnVjR+64cPR86nWonGiOfTgZPpJOOQiueQkx3v1hGfv44VEezyWqXahHV8iSC9TkRLU4RVgMGueNh2B/mHLPpmUEfrJMzUTnlHzUmgPNB2prV3Dqx1XV2X61hCETA1RU2iamB4k9ZKS4TVTxsN1b1TuhgjCazCsEq6T1WNdZYZk4iW8jCs5obSnBCTLjqoyQdT34DZdxGEyethgMvvXTS/ukltgOFeHFSVrQ5GN9MxwhsHdtvCIAkr/2g76nr0dRP2RTDZ3A9vXdh/bcQdWe5IxRPC6l0Dne+iA0rnLcbo7cTznF36zlsGBt+MqL7Z96dzDTw4hya65/laIvp1D8IqWu5V5yz3RCitaXX0rrOvhxh9kkFQEx2EuuuaEEG4IQNoxy44t+Wh917cUzcxulNdl2PKMMkuVZcPq4YImGxt5HaApgyybFcoFIVV7WMPoyt/GnxE9CzyYZUcV5AP3WPWDtJOSUqC5c+iABKdxg8zen/rVH19QszDlGP9nQ+KnNNWdK/tozRonjmsxmK5KuewYFiNQxdWVY4xVdk00D0N8nVEtJRcWMXHFfIPnJLewmjSObjorIrXFgirtPsoDKtgCEOOs0BYGd/SMHjlsJLufYy+GGhMNuolPTNHIlpWJqzi4wra+4Kf1kRLQQ3N4/QBnC4DC0+5p8vAvYEyUKaesAzUDAwV73mRsMq6D+FfdOM9sZ2iz0tERaZhlYRQ8VmqpJPKbG6H59Zkg70lv6pPuy7xwHpnPZiTDXYfg2TjurLbhZPdYL+9xPAgs8EehYK4Z9WYu8Guz4SA047vXfs4gJfO4S7e5N6IlrfPFVbiPen/KTlC4X7ehtV34AWZz3TVi8Nqb8jjC0RPlISV6FT25YO+QMcguJ/lbwbz57Ce/+hCIOb02NEFsRSdPVEvOrfGo3tuTw+rNNQn90yWnXHnprLAFw9EVCgOq/SbL9WxBJV0Ofcp/3vB4Hr2UOgGmu0BLmcPhd4nhzCzh0K3DHRPHobG4odCY+GVDfNDel8dK+vxwUz3UHZEYomYncsyYSWC/bJvoh59RjHv/aRrevCZxNgfTNj/cr+K6DnkNtiJiH5XDCsiKgWGFRGVAsOKiEqBYUVEpcCwIqJSYFgRUSkwrIioFBhWRFQKDCsiKgWGFRGVAsOKiEqBYUVEJTDGf1sTfAdPp0f/AAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
                                             </scg:List>
                                           </uix:TargetAnchorable.Anchors>
                                         </uix:TargetAnchorable>
@@ -404,34 +468,25 @@
                                   </Sequence>
                                 </uix:NCheckState.IfNotExists>
                                 <uix:NCheckState.Target>
-                                  <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" DesignTimeRectangle="304, 483, 328, 79" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Checking $9,622.13'" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='' class='pvd-tile__tile selected-account-card' aaname='Checking * Z06832372' check:innerText='Checking&amp;#xD;&amp;#xA;*&amp;#xD;&amp;#xA;Z06832372' /&gt;" Guid="2abfc20b-fdd2-467e-a02d-e2c617bf6fc6" InformativeScreenshot="6ecbd052e95383b9f1588bca23dd115c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" SearchSteps="FuzzySelector" Version="V2" Visibility="Interactive">
-                                    <uix:TargetAnchorable.Anchors>
-                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                        <uix:Target CvTextArea="302, 439, 91, 18" CvTextArgument="Accounts" CvType="Text" DesignTimeRectangle="304, 435, 295, 32" ElementType="Text" FriendlyName="'Accounts'" FullSelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' type='' class='' aaname='Accounts' check:innerText='Accounts' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAASsAAAAkCAYAAADRhRzVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAATbSURBVHhe7du9SyNbGAbw+TOmDGwj3EK7pFTYwrDFDdgIFpJKhi0uwxYSbhGGW0jYYglbBbtJIcRiyRYLsRHGQhiLC1oIY7EwhcUUFlNYpHnuOfORzMQTJxu9uoNP8QPJvJlzIszDe05OtPF4DCKi3x3DiohKgWFFRKXAsCKiUmBYEVEpMKyIqBQYVkRUCgwrIiqFx8Pquoe6pkHb7MFTXScieiGPhpV7sAZNhpW2hs6FuoaI6CXMD6twhJauYe2fLqxVDfr+CKGq7o3x+w0R3g3YP9XXiej/MTesguOmeCibGNyO4R3WJ3+rat8ShhXR65gTVh56m5lu6m4EU3RZ9UNPUfu2MKyIXocyrMKTFvSZfapo/2q1AzdTNyu8GaK710DtndznEmH3Rx3GlyG8YLY2gNu30FxfEePI2gpquxbsM3+mToTDSRfGVg2VqE5DpdoQ9xzBv8/Xjcc+7C1Rs2XDz70ec9ry/Rac7OvnVjR+64cPR86nWonGiOfTgZPpJOOQiueQkx3v1hGfv44VEezyWqXahHV8iSC9TkRLU4RVgMGueNh2B/mHLPpmUEfrJMzUTnlHzUmgPNB2prV3Dqx1XV2X61hCETA1RU2iamB4k9ZKS4TVTxsN1b1TuhgjCazCsEq6T1WNdZYZk4iW8jCs5obSnBCTLjqoyQdT34DZdxGEyethgMvvXTS/ukltgOFeHFSVrQ5GN9MxwhsHdtvCIAkr/2g76nr0dRP2RTDZ3A9vXdh/bcQdWe5IxRPC6l0Dne+iA0rnLcbo7cTznF36zlsGBt+MqL7Z96dzDTw4hya65/laIvp1D8IqWu5V5yz3RCitaXX0rrOvhxh9kkFQEx2EuuuaEEG4IQNoxy44t+Wh917cUzcxulNdl2PKMMkuVZcPq4YImGxt5HaApgyybFcoFIVV7WMPoyt/GnxE9CzyYZUcV5AP3WPWDtJOSUqC5c+iABKdxg8zen/rVH19QszDlGP9nQ+KnNNWdK/tozRonjmsxmK5KuewYFiNQxdWVY4xVdk00D0N8nVEtJRcWMXHFfIPnJLewmjSObjorIrXFgirtPsoDKtgCEOOs0BYGd/SMHjlsJLufYy+GGhMNuolPTNHIlpWJqzi4wra+4Kf1kRLQQ3N4/QBnC4DC0+5p8vAvYEyUKaesAzUDAwV73mRsMq6D+FfdOM9sZ2iz0tERaZhlYRQ8VmqpJPKbG6H59Zkg70lv6pPuy7xwHpnPZiTDXYfg2TjurLbhZPdYL+9xPAgs8EehYK4Z9WYu8Guz4SA047vXfs4gJfO4S7e5N6IlrfPFVbiPen/KTlC4X7ehtV34AWZz3TVi8Nqb8jjC0RPlISV6FT25YO+QMcguJ/lbwbz57Ce/+hCIOb02NEFsRSdPVEvOrfGo3tuTw+rNNQn90yWnXHnprLAFw9EVCgOq/SbL9WxBJV0Ofcp/3vB4Hr2UOgGmu0BLmcPhd4nhzCzh0K3DHRPHobG4odCY+GVDfNDel8dK+vxwUz3UHZEYomYncsyYSWC/bJvoh59RjHv/aRrevCZxNgfTNj/cr+K6DnkNtiJiH5XDCsiKgWGFRGVAsOKiEqBYUVEpcCwIqJSYFgRUSkwrIioFBhWRFQKDCsiKgWGFRGVAsOKiEqBYUVEJTDGf1sTfAdPp0f/AAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                      </scg:List>
-                                    </uix:TargetAnchorable.Anchors>
-                                  </uix:TargetAnchorable>
+                                  <uix:TargetAnchorable BrowserURL="synchrony.com/accounts" DesignTimeRectangle="377, 359, 786, 572" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='vista-root' tag='DIV' innertext='Sam’s Club® World Elite Mastercard® Account ending in 6633*' /&gt;" Guid="2f0dff7e-bde2-4931-a99f-35be22212044" InformativeScreenshot="4b0c4af94894dfb57ec98d20fd0bca0f.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Account Manager' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                 </uix:NCheckState.Target>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
                               </uix:NCheckState>
                             </Sequence>
-                          </uix:NCheckState.IfNotExists>
-                          <uix:NCheckState.Target>
-                            <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="543, 348, 362, 36" CvType="InputBox" DesignTimeRectangle="544, 350, 360, 34" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FriendlyName="'INPUT password'" FullSelectorArgument="&lt;webctrl id='password' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='form-control' aaname='Password' /&gt;" Guid="537800bd-e5fc-49b2-a9fb-f301318f7cf5" InformativeScreenshot="aa310f2451f9dc6883659ea05a930a07.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In to Fidelity Investments' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                              <uix:TargetAnchorable.Anchors>
-                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                  <uix:Target CvTextArea="472, 358, 57, 12" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="383, 350, 146, 24" ElementType="Text" FriendlyName="'Password'" FullSelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' type='' class='col-xs-3 col-sm-2 col-md-3 control-label' aaname='Password' check:innerText='Password' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAcCAYAAACDKkZcAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHDSURBVHhe7ZdbboQwDEW7J9Y1bCViJ/DHJzsYzTJGYg9pHjaJk5SpqpqHdI8U0RDHUPnUoV/Lsth5ni0A/wnEAipALKACxAIqQCygAsQCKkAsoALEAipALKACxAIqQCygAsQCKkCsw3lZ03W2K0Y/rbR+Q54m/A7mSXMHxDocEmt40dzdGbxcvR3fdONuQKwrUItl36Pts661Tv3WyaRwstuJLkc5eC0WuXgWCVDORSyNlHu148Pdexhr/JXeJ39HM0CsC/BBrPCzcVEein2MrrxuFjpbXIuFZem4+HVcvSfFxblfawsYRaHcueAsMcXHZ0Csk6nFah2FomsJYfxg8RgufordCJLE3Gm/n9Me/x7VUZaLKqUNq0JqR7UfYp2APHJ4bEWhIjWLWhx3QjDex6PY009jeC5fjbtyl6xEEc+FWDehcRRm5EeXLHAO3W/mSeLG7yTO0TuRsk4VYkiOP3Ws+o8BYp3KvliiG/yie0V5ipxFoVmEn7619vfXYuEb65Lsi7Wth+G6TOgu3MHyNTdaxeaR5y9E2IQV7yBzJ0kaYnk4h4/Ff4XgKCAWUAFiARUgFlABYgEVIBZQAWIBBaz9BjBVcEjXV5FxAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                </scg:List>
-                              </uix:TargetAnchorable.Anchors>
-                            </uix:TargetAnchorable>
-                          </uix:NCheckState.Target>
-                        </uix:NCheckState>
+                          </ui:CommentOut.Body>
+                        </ui:CommentOut>
                       </Sequence>
                     </uix:NCheckState.IfNotExists>
                     <uix:NCheckState.Target>
-                      <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/prgw/digital/login/full-page?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvTextArea="1123, 538, 7, 8" CvTextArgument="o" CvType="Text" DesignTimeRectangle="769, 523, 382, 37" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FriendlyName="'INPUT dom-pswd-input'" FullSelectorArgument="&lt;webctrl id='dom-pswd-input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='dom-pswd-input' tag='INPUT' type='password' class='pvd-input__input' aaname=' Password' /&gt;" Guid="35c6618d-6c33-417a-ad39-261c2d5043b2" InformativeScreenshot="3567b4f74f5f9264330e84b079f9197e.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log in to Fidelity' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
+                      <uix:TargetAnchorable BrowserURL="samsclub.syf.com/accounts/login" CVScreenId="2ed39bcd-826a-4108-b211-e7ef7ca51205" CvElementArea="562, 472, 278, 52" CvType="InputBox" DesignTimeRectangle="608, 474, 231, 48" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' class='sc-kCMKrZ kdEqAG' parentid='root' tag='DIV' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="fe9b6982-c017-4eb9-813c-753fcc73f5d0" InformativeScreenshot="47093ed97dbaa7eb8553bfcbaf05a7c1.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Your Sam&amp;apos;s Club Credit Card Account' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                         <uix:TargetAnchorable.Anchors>
                           <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                            <uix:Target CvTextArea="768, 496, 75, 14" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="769, 493, 74, 20" ElementType="Text" FriendlyName="'Password'" FullSelectorArgument="&lt;webctrl class='pvd-label__label' idx='2' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl class='pvd-label__label' type='' tag='LABEL' aaname=' ' check:innerText='Password' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAE4AAAAYCAYAAABUfcv3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHBSURBVFhH7ZXtjcMwCIYzY6QuFGWVdJR0kP7oGD5/gMGAry39U6m8ErqLYzA84HRJIZcCnFMBzqkA51SAcyrAORXgnCJwtz0ty2LafoM9P6jHda0M1usDVppeAldMOv6K3gC3pxOWis4N4F2O9Ivo3ODUujmZwicLDyRb03GHl1m9Id1aDLNRZm5n2sGXf0pUXNFwAnEY/hQTfU8fuEc6LhSkuprgipGfhlaMwGloxcD/fqSVP2fx/b1I3NfBiKIHYzUZ+beY//m/BM62+Q8EwW175LMUJjhOIAn98T08b3v1wwLkFerNGiaMNX4DdFjnZBKH9d5EFzirQJYQMwRlTRyHqCduPGOAAskX/+oHhbUYAq6Vq5xMrBNBVs39ZYNQz79xQhYUNA7nI3hYbC6uxWk5tf/LPpjaPh3USH5G1XeAsw9ACCppEL6XhzdZReNavp7FF4sECGu+tvUvi0eN4vlTbHVVB3Cskf6r+go421rh8z3t/ewjbDejmAaq98/jFmM1TcBxSJZ9fFVVgrlD40+2DY6KtwrUV2SWT58sPhlM6hMg983AVT2rjUTgQm8pwDkV4JwKcE4FOKcCnEsp/QEU8IlmI20m8wAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
+                            <uix:Target CVScreenId="2ed39bcd-826a-4108-b211-e7ef7ca51205" CvElementArea="562, 472, 278, 52" CvType="InputBox" DesignTimeRectangle="608, 487, 55, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' aaname='User ID' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' innertext='User ID' check:innerText='User ID' /&gt;" Guid="1ec98132-d0ef-421d-8857-0d41e5a77658" SearchSteps="FuzzySelector, CV" />
                           </scg:List>
                         </uix:TargetAnchorable.Anchors>
                       </uix:TargetAnchorable>
@@ -443,17 +498,17 @@
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                   </uix:NCheckState>
-                  <If Condition="[blnFidelityAppReady]" DisplayName="If the broswer is open let's make sure we are on Cash Management" sap:VirtualizedContainerService.HintSize="2790,684" sap2010:WorkflowViewState.IdRef="If_2">
+                  <If Condition="[blnSiteAppReady]" DisplayName="If the broswer is open let's make sure we are Recent Activity" sap:VirtualizedContainerService.HintSize="522,880" sap2010:WorkflowViewState.IdRef="If_2">
                     <If.Then>
-                      <Sequence sap:VirtualizedContainerService.HintSize="996,502" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486,660" sap2010:WorkflowViewState.IdRef="Sequence_13">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <uix:NCheckState DisplayName="Is the app already open" sap:VirtualizedContainerService.HintSize="954,414" sap2010:WorkflowViewState.IdRef="NCheckState_5" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="30" Version="V3">
+                        <uix:NCheckState DisplayName="Is the app already open" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="452,600" sap2010:WorkflowViewState.IdRef="NCheckState_5" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="30" Version="V3">
                           <uix:NCheckState.IfExists>
-                            <Sequence DisplayName="Confirmed, keep going." sap:VirtualizedContainerService.HintSize="450,105" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                            <Sequence DisplayName="Confirmed, keep going." sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_11">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -462,36 +517,50 @@
                             </Sequence>
                           </uix:NCheckState.IfExists>
                           <uix:NCheckState.IfNotExists>
-                            <Sequence DisplayName="Target does not appear - Go to Cash Management " sap:VirtualizedContainerService.HintSize="450,197" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                            <Sequence DisplayName="Target does not appear - Go to Cash Management " sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_12">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <uix:NGoToUrl DelayAfter="15" DisplayName="Go To URL" sap:VirtualizedContainerService.HintSize="388,82" sap2010:WorkflowViewState.IdRef="NGoToUrl_1" Url="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" Version="V3" />
+                              <uix:NGoToUrl DelayAfter="15" DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="NGoToUrl_1" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Url="[strSynchURL]" Version="V3" />
                             </Sequence>
                           </uix:NCheckState.IfNotExists>
                           <uix:NCheckState.Target>
-                            <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" DesignTimeRectangle="304, 483, 328, 79" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Checking $9,622.13'" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='' class='pvd-tile__tile selected-account-card' aaname='Checking * Z06832372' check:innerText='Checking&amp;#xD;&amp;#xA;*&amp;#xD;&amp;#xA;Z06832372' /&gt;" Guid="2abfc20b-fdd2-467e-a02d-e2c617bf6fc6" InformativeScreenshot="6ecbd052e95383b9f1588bca23dd115c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" SearchSteps="FuzzySelector" Version="V2" Visibility="Interactive">
-                              <uix:TargetAnchorable.Anchors>
-                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                  <uix:Target CvTextArea="302, 439, 91, 18" CvTextArgument="Accounts" CvType="Text" DesignTimeRectangle="304, 435, 295, 32" ElementType="Text" FriendlyName="'Accounts'" FullSelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' type='' class='' aaname='Accounts' check:innerText='Accounts' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAASsAAAAkCAYAAADRhRzVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAATbSURBVHhe7du9SyNbGAbw+TOmDGwj3EK7pFTYwrDFDdgIFpJKhi0uwxYSbhGGW0jYYglbBbtJIcRiyRYLsRHGQhiLC1oIY7EwhcUUFlNYpHnuOfORzMQTJxu9uoNP8QPJvJlzIszDe05OtPF4DCKi3x3DiohKgWFFRKXAsCKiUmBYEVEpMKyIqBQYVkRUCgwrIiqFx8Pquoe6pkHb7MFTXScieiGPhpV7sAZNhpW2hs6FuoaI6CXMD6twhJauYe2fLqxVDfr+CKGq7o3x+w0R3g3YP9XXiej/MTesguOmeCibGNyO4R3WJ3+rat8ShhXR65gTVh56m5lu6m4EU3RZ9UNPUfu2MKyIXocyrMKTFvSZfapo/2q1AzdTNyu8GaK710DtndznEmH3Rx3GlyG8YLY2gNu30FxfEePI2gpquxbsM3+mToTDSRfGVg2VqE5DpdoQ9xzBv8/Xjcc+7C1Rs2XDz70ec9ry/Rac7OvnVjR+64cPR86nWonGiOfTgZPpJOOQiueQkx3v1hGfv44VEezyWqXahHV8iSC9TkRLU4RVgMGueNh2B/mHLPpmUEfrJMzUTnlHzUmgPNB2prV3Dqx1XV2X61hCETA1RU2iamB4k9ZKS4TVTxsN1b1TuhgjCazCsEq6T1WNdZYZk4iW8jCs5obSnBCTLjqoyQdT34DZdxGEyethgMvvXTS/ukltgOFeHFSVrQ5GN9MxwhsHdtvCIAkr/2g76nr0dRP2RTDZ3A9vXdh/bcQdWe5IxRPC6l0Dne+iA0rnLcbo7cTznF36zlsGBt+MqL7Z96dzDTw4hya65/laIvp1D8IqWu5V5yz3RCitaXX0rrOvhxh9kkFQEx2EuuuaEEG4IQNoxy44t+Wh917cUzcxulNdl2PKMMkuVZcPq4YImGxt5HaApgyybFcoFIVV7WMPoyt/GnxE9CzyYZUcV5AP3WPWDtJOSUqC5c+iABKdxg8zen/rVH19QszDlGP9nQ+KnNNWdK/tozRonjmsxmK5KuewYFiNQxdWVY4xVdk00D0N8nVEtJRcWMXHFfIPnJLewmjSObjorIrXFgirtPsoDKtgCEOOs0BYGd/SMHjlsJLufYy+GGhMNuolPTNHIlpWJqzi4wra+4Kf1kRLQQ3N4/QBnC4DC0+5p8vAvYEyUKaesAzUDAwV73mRsMq6D+FfdOM9sZ2iz0tERaZhlYRQ8VmqpJPKbG6H59Zkg70lv6pPuy7xwHpnPZiTDXYfg2TjurLbhZPdYL+9xPAgs8EehYK4Z9WYu8Guz4SA047vXfs4gJfO4S7e5N6IlrfPFVbiPen/KTlC4X7ehtV34AWZz3TVi8Nqb8jjC0RPlISV6FT25YO+QMcguJ/lbwbz57Ce/+hCIOb02NEFsRSdPVEvOrfGo3tuTw+rNNQn90yWnXHnprLAFw9EVCgOq/SbL9WxBJV0Ofcp/3vB4Hr2UOgGmu0BLmcPhd4nhzCzh0K3DHRPHobG4odCY+GVDfNDel8dK+vxwUz3UHZEYomYncsyYSWC/bJvoh59RjHv/aRrevCZxNgfTNj/cr+K6DnkNtiJiH5XDCsiKgWGFRGVAsOKiEqBYUVEpcCwIqJSYFgRUSkwrIioFBhWRFQKDCsiKgWGFRGVAsOKiEqBYUVEJTDGf1sTfAdPp0f/AAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                </scg:List>
-                              </uix:TargetAnchorable.Anchors>
-                            </uix:TargetAnchorable>
+                            <uix:TargetAnchorable BrowserURL="synchrony.com/accounts" CVScreenId="83cb0b83-b9d4-4033-90e8-bbd42146771f" CvTextArea="1183, 168, 153, 24" CvTextArgument="Recent Activity" CvType="Text" DesignTimeRectangle="1160, 151, 768, 56" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='activity-modal' tag='DIV' innertext='Recent Activity' /&gt;" Guid="19b3ec8c-37cf-4bd8-9b2f-f1eaaed23b79" InformativeScreenshot="2a523dacef2a6c6a453a5d44ae632bb9.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Account Manager' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
                           </uix:NCheckState.Target>
                         </uix:NCheckState>
                       </Sequence>
                     </If.Then>
                     <If.Else>
-                      <Sequence sap2010:WorkflowViewState.IdRef="Sequence_14" />
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="486,90" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
                     </If.Else>
                   </If>
                 </Sequence>
               </ActivityAction>
             </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.OCREngine>
+              <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                <ActivityFunc.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                </ActivityFunc.Argument>
+              </ActivityFunc>
+            </uix:NApplicationCard.OCREngine>
             <uix:NApplicationCard.TargetApp>
-              <uix:TargetApp Area="-1928, -8, 1936, 1096" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKXSURBVDhPdVNpT1NREH38CdFfoCGuUVGkirhEwUDihhIxbnH5QEgMikQtYGWRUiGCglTCEqoB0RYEWfrBpaQUTNMCBQTKTqGUskjUoFQZZ6Z9pIiel0nuuzNn7pnz7hP+BgCsHnD2yl4aVRZlY45DqcuerDRXtI3ODidSzlO2Epj06ZnoTEmsvukKSPeD0Jzd4J+2luNAlj9IMjZCSu1d19jsaALVemhu0Iahv7E6NEcCIdmBTDqZfxiOPT0IgfL1cEV1hveCHm6B8NxgaLOZXi9rYrGZU0VihDIEzhYdhUOPAiC1TgoxZZfg9LMjEP5kL5wvPsE1tB6eHkxgMnZaE6eOdgVnbuUTqaDEoMQGu0DbVQOvTC94HPSEcxL5BnyXQHLt7QXk+grtY61pO9LWLZ2e+yETrj2PAp31HYzODEO/0wotg3q4WBKBpDtwSx3tboSe2GZHpIKqpbCTTCJ5YSiNRiHy3PwX6JvsxUMApr45wTTyCS5gEyKL8dZSaRYev1dM0QuNEK+JgarWCibOfJ8GtbmMGxCsjm7QmMshvT4JLpdGwr7MbVCkz3MIeR+znN4NaOYuu4XligoW8em2d0KGVsbeiAoK9bkOodxYaqERyHkyhwrIsMiCMEB1HMVN+VDaXMA15MG5ouNsZnW7xiRYHT33dj7w445kYl3HGziFn02hvc+ni/jhmueRghSbuXaPYhMMTQ9I+epKq2Jd9N2vqqKW5BmHmt1ML8hq4lnB/qztIG+Q/cQtX74LXeOWZJIvkqnZ78VfbpYXJubGWQHdC1SeyGQC5nwMfboqsQkZ+D/QGE19Og0uV/4P3fYOWVJN3IJhoJGL/4GvGNcxlpO9gUlfjBsYDRifPUHrWIxVnjIPBOEPJbR2sBHtwqAAAAAASUVORK5CYII=" InformativeScreenshot="63be0555f3e0d82d7a780cb90112b0a9.jpg" Selector="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" Title="Cash Management | Fidelity.com" Url="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" />
+              <uix:TargetApp Area="-1928, -8, 1936, 1096" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKXSURBVDhPdVNpT1NREH38CdFfoCGuUVGkirhEwUDihhIxbnH5QEgMikQtYGWRUiGCglTCEqoB0RYEWfrBpaQUTNMCBQTKTqGUskjUoFQZZ6Z9pIiel0nuuzNn7pnz7hP+BgCsHnD2yl4aVRZlY45DqcuerDRXtI3ODidSzlO2Epj06ZnoTEmsvukKSPeD0Jzd4J+2luNAlj9IMjZCSu1d19jsaALVemhu0Iahv7E6NEcCIdmBTDqZfxiOPT0IgfL1cEV1hveCHm6B8NxgaLOZXi9rYrGZU0VihDIEzhYdhUOPAiC1TgoxZZfg9LMjEP5kL5wvPsE1tB6eHkxgMnZaE6eOdgVnbuUTqaDEoMQGu0DbVQOvTC94HPSEcxL5BnyXQHLt7QXk+grtY61pO9LWLZ2e+yETrj2PAp31HYzODEO/0wotg3q4WBKBpDtwSx3tboSe2GZHpIKqpbCTTCJ5YSiNRiHy3PwX6JvsxUMApr45wTTyCS5gEyKL8dZSaRYev1dM0QuNEK+JgarWCibOfJ8GtbmMGxCsjm7QmMshvT4JLpdGwr7MbVCkz3MIeR+znN4NaOYuu4XligoW8em2d0KGVsbeiAoK9bkOodxYaqERyHkyhwrIsMiCMEB1HMVN+VDaXMA15MG5ouNsZnW7xiRYHT33dj7w445kYl3HGziFn02hvc+ni/jhmueRghSbuXaPYhMMTQ9I+epKq2Jd9N2vqqKW5BmHmt1ML8hq4lnB/qztIG+Q/cQtX74LXeOWZJIvkqnZ78VfbpYXJubGWQHdC1SeyGQC5nwMfboqsQkZ+D/QGE19Og0uV/4P3fYOWVJN3IJhoJGL/4GvGNcxlpO9gUlfjBsYDRifPUHrWIxVnjIPBOEPJbR2sBHtwqAAAAAASUVORK5CYII=" InformativeScreenshot="f7a5dd2bd958536207a213269180b0c0.jpg" Selector="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" Url="https://www.synchrony.com/accounts/?client=sams">
+                <uix:TargetApp.Arguments>
+                  <InArgument x:TypeArguments="x:String" />
+                </uix:TargetApp.Arguments>
+                <uix:TargetApp.WorkingDirectory>
+                  <InArgument x:TypeArguments="x:String" />
+                </uix:TargetApp.WorkingDirectory>
+              </uix:TargetApp>
             </uix:NApplicationCard.TargetApp>
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -502,6 +571,9 @@
           </uix:NApplicationCard>
         </Sequence>
       </ui:InterruptibleWhile.Body>
+      <ui:InterruptibleWhile.Condition>
+        <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="intRetryCount &lt; intMaxRetry AND blnSiteAppReady = False" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+      </ui:InterruptibleWhile.Condition>
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -509,7 +581,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:InterruptibleWhile>
-    <If Condition="[blnFidelityAppReady]" DisplayName="Did we log in successfully?" sap:VirtualizedContainerService.HintSize="2894,405.3333333333333" sap2010:WorkflowViewState.IdRef="If_1">
+    <If Condition="[blnSiteAppReady]" DisplayName="Did we log in successfully?" sap:VirtualizedContainerService.HintSize="594,89" sap2010:WorkflowViewState.IdRef="If_1">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -517,7 +589,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <If.Then>
-        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_17">
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_17">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -526,445 +598,22 @@
         </Sequence>
       </If.Then>
       <If.Else>
-        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,174.66666666666666" sap2010:WorkflowViewState.IdRef="Sequence_18">
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_18">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Throw Exception="[New Exception(&quot;ERROR: Fidelity app would not start.  The Fidelity site may be down.  Will stop trying and try again later.&quot;)]" sap:VirtualizedContainerService.HintSize="382,114.66666666666667" sap2010:WorkflowViewState.IdRef="Throw_1" />
+          <Throw Exception="[New Exception(&quot;ERROR: Fidelity app would not start.  The Fidelity site may be down.  Will stop trying and try again later.&quot;)]" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Throw_1" />
         </Sequence>
       </If.Else>
     </If>
-    <Sequence DisplayName="Sequence" sap:VirtualizedContainerService.HintSize="2894,122.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_19">
+    <Sequence DisplayName="Sequence" sap:VirtualizedContainerService.HintSize="594,113" sap2010:WorkflowViewState.IdRef="Sequence_19">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-    </Sequence>
-    <Sequence DisplayName="Open_Fidelity_Cash_Management" sap:VirtualizedContainerService.HintSize="2894,48" sap2010:WorkflowViewState.IdRef="Sequence_2">
-      <Sequence.Variables>
-        <Variable x:TypeArguments="x:Int32" Name="intWaitSeconds" />
-        <Variable x:TypeArguments="x:String" Name="strFidUsername" />
-        <Variable x:TypeArguments="ss:SecureString" Name="strFidPassword" />
-        <Variable x:TypeArguments="x:Int32" Name="intMaxRetry" />
-        <Variable x:TypeArguments="x:Int32" Name="intRetryCount" />
-        <Variable x:TypeArguments="ss:SecureString" Name="encryptionKey" />
-        <Variable x:TypeArguments="x:String" Name="strFilePath" />
-      </Sequence.Variables>
-      <sap:WorkflowViewStateService.ViewState>
-        <scg:Dictionary x:TypeArguments="x:String, x:Object">
-          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-          <x:Boolean x:Key="IsPinned">False</x:Boolean>
-        </scg:Dictionary>
-      </sap:WorkflowViewStateService.ViewState>
-      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="2962,141" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Logging into Fidelity&quot;]" />
-      <ui:GetRobotCredential TimeoutMS="{x:Null}" Username="{x:Null}" AssetName="Encryption Key" CacheStrategy="None" DisplayName="Get Encryption" FolderPath="Fidelity YNAB Sync" sap:VirtualizedContainerService.HintSize="2962,143" sap2010:WorkflowViewState.IdRef="GetRobotCredential_2" Password="[encryptionKey]" />
-      <ui:GetRobotAsset TimeoutMS="{x:Null}" AssetName="File Path" CacheStrategy="None" DisplayName="Get Asset" FolderPath="Fidelity YNAB Sync" sap:VirtualizedContainerService.HintSize="2962,143" sap2010:WorkflowViewState.IdRef="GetRobotAsset_2">
-        <ui:GetRobotAsset.Value>
-          <OutArgument x:TypeArguments="x:String">[strFilePath]</OutArgument>
-        </ui:GetRobotAsset.Value>
-      </ui:GetRobotAsset>
-      <l:Get_local_credentials_from_encrypted_text_file DisplayName="Get local credentials from encrypted text file" sap:VirtualizedContainerService.HintSize="2962,294" sap2010:WorkflowViewState.IdRef="Get_local_credentials_from_encrypted_text_file_2" secureEncryptionKey="[encryptionKey]" securePassword="[strFidPassword]" strEncryptedKeyPairFileName="F-Encryption.txt" strFilePath="[strFilePath]" strUserName="[strFidUsername]" />
-      <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="2962,209" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
-        <ui:MultipleAssign.AssignOperations>
-          <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
-            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_5">
-              <ui:AssignOperation.To>
-                <OutArgument x:TypeArguments="x:Int32">[intWaitSeconds]</OutArgument>
-              </ui:AssignOperation.To>
-              <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:Int32">2</InArgument>
-              </ui:AssignOperation.Value>
-            </ui:AssignOperation>
-            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_6">
-              <ui:AssignOperation.To>
-                <OutArgument x:TypeArguments="x:Boolean">[blnFidelityAppReady]</OutArgument>
-              </ui:AssignOperation.To>
-              <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:Boolean">False</InArgument>
-              </ui:AssignOperation.Value>
-            </ui:AssignOperation>
-            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_7">
-              <ui:AssignOperation.To>
-                <OutArgument x:TypeArguments="x:Int32">[intMaxRetry]</OutArgument>
-              </ui:AssignOperation.To>
-              <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:Int32">3</InArgument>
-              </ui:AssignOperation.Value>
-            </ui:AssignOperation>
-            <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_8">
-              <ui:AssignOperation.To>
-                <OutArgument x:TypeArguments="x:Int32">[intRetryCount]</OutArgument>
-              </ui:AssignOperation.To>
-              <ui:AssignOperation.Value>
-                <InArgument x:TypeArguments="x:Int32">0</InArgument>
-              </ui:AssignOperation.Value>
-            </ui:AssignOperation>
-          </scg:List>
-        </ui:MultipleAssign.AssignOperations>
-      </ui:MultipleAssign>
-      <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[intRetryCount &lt; intMaxRetry AND blnFidelityAppReady = False]" DisplayName="Login Retry loop till the Fidelity app is confirmed opened or too many attempts" sap:VirtualizedContainerService.HintSize="2962,3317" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_2">
-        <ui:InterruptibleWhile.Body>
-          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="2928,3181" sap2010:WorkflowViewState.IdRef="Sequence_33">
-            <sap:WorkflowViewStateService.ViewState>
-              <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-              </scg:Dictionary>
-            </sap:WorkflowViewStateService.ViewState>
-            <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Browser Chrome: Cash Management | Fidelity.com" sap:VirtualizedContainerService.HintSize="2886,3093" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" OutUiElement="[uieFidelityApp]" ScopeGuid="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V2" WindowResize="Maximize">
-              <uix:NApplicationCard.Body>
-                <ActivityAction x:TypeArguments="x:Object">
-                  <ActivityAction.Argument>
-                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
-                  </ActivityAction.Argument>
-                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="2852,2876" sap2010:WorkflowViewState.IdRef="Sequence_32">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <Assign sap:VirtualizedContainerService.HintSize="2790,85.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_5">
-                      <Assign.To>
-                        <OutArgument x:TypeArguments="x:Int32">[intRetryCount]</OutArgument>
-                      </Assign.To>
-                      <Assign.Value>
-                        <InArgument x:TypeArguments="x:Int32">[intRetryCount + 1]</InArgument>
-                      </Assign.Value>
-                    </Assign>
-                    <uix:NCheckState DisplayName="Check to see which login screen we have (passwords ar different)" sap:VirtualizedContainerService.HintSize="2790,1901.3333333333333" sap2010:WorkflowViewState.IdRef="NCheckState_9" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="2" Version="V3">
-                      <uix:NCheckState.IfExists>
-                        <Sequence DisplayName="Normal login Screen" sap:VirtualizedContainerService.HintSize="496,1093" sap2010:WorkflowViewState.IdRef="Sequence_20">
-                          <sap:WorkflowViewStateService.ViewState>
-                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                            </scg:Dictionary>
-                          </sap:WorkflowViewStateService.ViewState>
-                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Text="[strFidUsername]" Version="V3">
-                            <uix:NTypeInto.Target>
-                              <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/prgw/digital/login/full-page?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="766, 406, 388, 44" CvType="InputBox" DesignTimeRectangle="769, 410, 382, 37" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'INPUT dom-username-input'" FullSelectorArgument="&lt;webctrl id='dom-username-input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='dom-username-input' tag='INPUT' type='text' class='pvd-input__input' aaname=' Username' /&gt;" Guid="fb031f3c-1121-47b5-8a29-058b0b59e52a" InformativeScreenshot="08c971f31964067e8454e28216df89a6.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log in to Fidelity' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                <uix:TargetAnchorable.Anchors>
-                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                    <uix:Target CvTextArea="768, 383, 79, 14" CvTextArgument="Username" CvType="Text" DesignTimeRectangle="769, 380, 77, 20" ElementType="Text" FriendlyName="'Username'" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='pvd-label__label' aaname=' ' check:innerText='Username' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFEAAAAYCAYAAACC2BGSAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAF/SURBVFhH7ZXBrcMgDECZMVIXqrJKMkozSA8Zwx8INgbsRi3+Nz/JFzBgHk4bwJnGJRrgEg1wiQa4RANcogEu0YAq8VghhADhscFZhoj3BkuaCwts7zLmEC7RAJdowJTE1zON8VjhVeYyuCdGtzeuX/d2fxo/TtgeZe2wvpsrsezNCbDm8VhXV0vOo3tdsR5lGTGeMeZMSBwFpqgSz30R5u9yrv31tTGetFqUmKKK1HPk4E2CDzBG+1A/S8QD+KEceR7lYBEki8Rc9HkZ6qSu2znDHVCiImfIq50m18Y6u4wkDDuRFUoXVqIUJsqKyOPyBcSzPkqstfNPsz3zroPb/UaJ0ksrc6rIO4nlknMSWUf18e8S27VVIi9KbOEYUpdmus9B+SPqmZKID8VrxXOnJdac/qdGgkmsG8nBC9G6oOZ82guLN5EohYFE/Y4xumZqJGaoi/RF8gFC1ykXNZEYwby6b58zIzGhfNa3Ep2vcYkGuEQDXKIBLtEAlzgNwB//HozvtT8CIwAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
-                                  </scg:List>
-                                </uix:TargetAnchorable.Anchors>
-                              </uix:TargetAnchorable>
-                            </uix:NTypeInto.Target>
-                          </uix:NTypeInto>
-                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NTypeInto_6" IsPassword="True" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" SecureText="[strFidPassword]" Version="V3">
-                            <uix:NTypeInto.Target>
-                              <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/prgw/digital/login/full-page?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvTextArea="1123, 538, 7, 8" CvTextArgument="o" CvType="Text" DesignTimeRectangle="769, 523, 382, 37" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FriendlyName="'INPUT dom-pswd-input'" FullSelectorArgument="&lt;webctrl id='dom-pswd-input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='dom-pswd-input' tag='INPUT' type='password' class='pvd-input__input' aaname=' Password' /&gt;" Guid="31ea5f0e-45d2-4f0d-bc2a-f37de33ee138" InformativeScreenshot="65fde1d0094b68041f6dc1aa21a5df0d.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log in to Fidelity' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                <uix:TargetAnchorable.Anchors>
-                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                    <uix:Target CvTextArea="768, 496, 75, 14" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="769, 493, 74, 20" ElementType="Text" FriendlyName="'Password'" FullSelectorArgument="&lt;webctrl class='pvd-label__label' idx='2' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl class='pvd-label__label' type='' tag='LABEL' aaname=' ' check:innerText='Password' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAE4AAAAYCAYAAABUfcv3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHBSURBVFhH7ZXtjcMwCIYzY6QuFGWVdJR0kP7oGD5/gMGAry39U6m8ErqLYzA84HRJIZcCnFMBzqkA51SAcyrAORXgnCJwtz0ty2LafoM9P6jHda0M1usDVppeAldMOv6K3gC3pxOWis4N4F2O9Ivo3ODUujmZwicLDyRb03GHl1m9Id1aDLNRZm5n2sGXf0pUXNFwAnEY/hQTfU8fuEc6LhSkuprgipGfhlaMwGloxcD/fqSVP2fx/b1I3NfBiKIHYzUZ+beY//m/BM62+Q8EwW175LMUJjhOIAn98T08b3v1wwLkFerNGiaMNX4DdFjnZBKH9d5EFzirQJYQMwRlTRyHqCduPGOAAskX/+oHhbUYAq6Vq5xMrBNBVs39ZYNQz79xQhYUNA7nI3hYbC6uxWk5tf/LPpjaPh3USH5G1XeAsw9ACCppEL6XhzdZReNavp7FF4sECGu+tvUvi0eN4vlTbHVVB3Cskf6r+go421rh8z3t/ewjbDejmAaq98/jFmM1TcBxSJZ9fFVVgrlD40+2DY6KtwrUV2SWT58sPhlM6hMg983AVT2rjUTgQm8pwDkV4JwKcE4FOKcCnEsp/QEU8IlmI20m8wAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
-                                  </scg:List>
-                                </uix:TargetAnchorable.Anchors>
-                              </uix:TargetAnchorable>
-                            </uix:NTypeInto.Target>
-                          </uix:NTypeInto>
-                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log in'" sap:VirtualizedContainerService.HintSize="434,157" sap2010:WorkflowViewState.IdRef="NClick_4" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
-                            <uix:NClick.Target>
-                              <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/prgw/digital/login/full-page?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="766, 583, 388, 40" CvTextArea="935, 595, 48, 18" CvTextArgument="Log in" CvType="Button" DesignTimeRectangle="786, 593, 348, 19" DesignTimeScaleFactor="1" FriendlyName="'Log in'" FullSelectorArgument="&lt;webctrl parentid='dom-login-button' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='dom-login-button' tag='DIV' type='' class='pvd-button__contents' aaname='  ' check:innerText='Log in' /&gt;" Guid="2502d704-a40f-478d-a717-d25cfa409c48" InformativeScreenshot="e1026800bbddfa9c348260ecf1922c79.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log in to Fidelity' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                <uix:TargetAnchorable.Anchors>
-                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                    <uix:Target CvTextArea="768, 333, 76, 28" CvTextArgument="Log in" CvType="Text" DesignTimeRectangle="769, 328, 75, 33" ElementType="Text" FriendlyName="'Log in'" FullSelectorArgument="&lt;webctrl id='dom-login-header' tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl id='dom-login-header' tag='H1' type='' class='pvd-title__heading pvd-title__heading--level-3' aaname='Log in' check:innerText='Log in' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAE8AAAAlCAYAAAADW7S6AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMrSURBVGhD7Zi/a9tAFMf9Z2g1ZDF0aDZrjCBDDV0EWQwZgqcgMpSQoZgsQWQopkPwFEKGgDIElE0dCs6oDIV0S4aCMnjw4MFDBg0dvj0lpx9nnSQr51pKex94i969091X7+7eqQHJq5HiCSDFE0CKJ4AUTwApngBSPAGkeAJI8QSQ4gnAiDe51NFoNKjpsMbU8VZ5cjH40CRzUaB9cuDRx8vinxaPnU8Tgx/UsST+k8xronMgM69WSPEEWK540zvYXwzoGy0otB/lnQZ9dwjnYUYb5TDz4Jyw8Zm2ZWFCwzK5NRMx7Hy8i8Rct+3nvvwHG+aOiubzcwWtjR7M63tkjXxJ4vm4P+/Rl2abumfD+01D5vDJRDWFH8c1QfH87/ux7/0A9lX2+NUjl8wwzVLE8y67xZlCTdm20hv32Ea3jHCBCYrH+opMQf8mLZ+4eL/O0Em+qG3A+jmLvpT/OMJgKzjx4jb6JTtt71SL/UoH5s0kjh+PYH5UIr+y62QuoxRlxFvTMYje62PyrQ816T8YpbJPWLy7r+txjNKF9UgdDB6srbBfYptnieybwdmNfdopp6AgH0gLYxsGnEXVW1g8DcMH+jzCx+hz/NF4mS4o3gT2dtie2KFLn6dh9phGF3Y0EraPYvEWXBEBC4vH75PR42+Il8wo/SKnDM0ZLJu9+cs22NzvqK+QuovHZB5nXwjJzjzC/L6ZYx1eZmZRb/HmsiaIKb3nveBdG1iP+uGbulfyilV38VJZs9bD8Da57FwMd/JP2yCDnT31xa+0oCWL5DWVFNkDWKTP0lQnXoGRwjFEuM4jEwnjSy3LIt6CeMGxLnLDmFx1ue3nrdnWYZyQpbv0UqVS8SivvdtOHRhlbhhtE+4Tjc1jleJVRvBD4FhHK5pMsaX3zdVTvXhPLsw2FYXcUM7I1Y6HP3bQD9sFxsv8FVO5eMx+x1kaSdzDWDyZeQT/pp84qVUY5y45ENhS2yfL2j034ou6Qu63U+qskBrseT7cY23xUmdjHza3EF899TgwCEExbZ3so7epocWcvMEfXQ29g+FzoZx1/auC2oj3FpHiCSDFezXAH17xx5GQfT8qAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                  </scg:List>
-                                </uix:TargetAnchorable.Anchors>
-                              </uix:TargetAnchorable>
-                            </uix:NClick.Target>
-                          </uix:NClick>
-                          <Assign sap:VirtualizedContainerService.HintSize="434,82" sap2010:WorkflowViewState.IdRef="Assign_6">
-                            <Assign.To>
-                              <OutArgument x:TypeArguments="x:Boolean">[blnFidelityAppReady]</OutArgument>
-                            </Assign.To>
-                            <Assign.Value>
-                              <InArgument x:TypeArguments="x:Boolean">True</InArgument>
-                            </Assign.Value>
-                          </Assign>
-                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="434,143" sap2010:WorkflowViewState.IdRef="LogMessage_8" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Started new session.  Succesfully logged in with the standard login screen.&quot;]" />
-                        </Sequence>
-                      </uix:NCheckState.IfExists>
-                      <uix:NCheckState.IfNotExists>
-                        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="2240,1680" sap2010:WorkflowViewState.IdRef="Sequence_27">
-                          <sap:WorkflowViewStateService.ViewState>
-                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                            </scg:Dictionary>
-                          </sap:WorkflowViewStateService.ViewState>
-                          <uix:NCheckState DisplayName="Check for the session time out login screen" sap:VirtualizedContainerService.HintSize="2178,1564" sap2010:WorkflowViewState.IdRef="NCheckState_8" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="2" Version="V3">
-                            <uix:NCheckState.IfExists>
-                              <Sequence DisplayName="Target Appears - Time Out login screen" sap:VirtualizedContainerService.HintSize="496,1113.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_21">
-                                <sap:WorkflowViewStateService.ViewState>
-                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                  </scg:Dictionary>
-                                </sap:WorkflowViewStateService.ViewState>
-                                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,222.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_7" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Text="[strFidUsername]" Version="V3">
-                                  <uix:NTypeInto.Target>
-                                    <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="544, 243, 362, 37" CvType="InputBox" DesignTimeRectangle="544, 244, 360, 34" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'INPUT userId-input'" FullSelectorArgument="&lt;webctrl id='userId-input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='userId-input' tag='INPUT' type='text' class='fs-mask-username fs-nounmask form-control' aaname='Username' /&gt;" Guid="afb30e67-a348-414f-80ce-ab69a84679b1" InformativeScreenshot="4ed7dbe3ea76ad5cf0aa769bd555d5f5.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In to Fidelity Investments' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                      <uix:TargetAnchorable.Anchors>
-                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                          <uix:Target CvTextArea="471, 252, 59, 12" CvTextArgument="Username" CvType="Text" DesignTimeRectangle="383, 244, 146, 24" ElementType="Text" FriendlyName="'Username'" FullSelectorArgument="&lt;webctrl id='fs-userid-label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-userid-label' tag='LABEL' type='' class='col-xs-3 col-sm-2 col-md-3 control-label' aaname='Username' check:innerText='Username' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAcCAYAAACDKkZcAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGqSURBVHhe7ZVbjoMwDEVnT6wLthJ1J/DHJzuouoxK7MHNwyZOoAI043yM7pGikpeTygfzsywLzfNMAPwlEAuYALGACRALmACxgAkQC5gAsYAJEAuYALGACRALmACxgAkQC5gAsVryHmnoOhqmlQc8R2P/AIjVEogFTLgiFvc7bu6ZhiNPt413naMXD78eqe/ib9iz0tj7536kkcf0er+D3BbHtwfPcHw3qTv4uRQ/tIHGd1pKxGfwuvrFgFgtORUrCxF6IkxM++k6LaEknUWozg3r5XmdhrxXxGXRJG5ayzIe3U2EVC8BxGrJVbFUAoUkQK4YqZ8SWyQ5InFkjKWQyhQpq5YWSwQpz9Qy1/FSX/8viNWSU7E8xedOEiny1C0l/atYm5xahCzvTqarYvGd8z24KXEhVlP2b/ahbJFcUcJcXbE0t8T6IvLvKtYeiNUUqRZZgjJ5VcJ0ogshSnHuVSz9LPe5K1Z1ZrUvALGaw4lVTSdEBNrmdVXgBKaWRbonlgjDcfohC3tDrK3PceqKC7GACRALmACxgAkQC5gAsYAJEAuYALGAAUQfPTN12uAXZuwAAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
-                                        </scg:List>
-                                      </uix:TargetAnchorable.Anchors>
-                                    </uix:TargetAnchorable>
-                                  </uix:NTypeInto.Target>
-                                </uix:NTypeInto>
-                                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="434,222.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_8" IsPassword="True" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" SecureText="[strFidPassword]" Version="V3">
-                                  <uix:NTypeInto.Target>
-                                    <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="543, 348, 362, 36" CvType="InputBox" DesignTimeRectangle="544, 350, 360, 34" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FriendlyName="'INPUT password'" FullSelectorArgument="&lt;webctrl id='password' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='form-control' aaname='Password' /&gt;" Guid="5ca72307-23f2-4d5e-99f2-ed8584bf061e" InformativeScreenshot="55edf5b41fe09bee19398aef620140dc.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In to Fidelity Investments' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                      <uix:TargetAnchorable.Anchors>
-                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                          <uix:Target CvTextArea="472, 358, 57, 12" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="383, 350, 146, 24" ElementType="Text" FriendlyName="'Password'" FullSelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' type='' class='col-xs-3 col-sm-2 col-md-3 control-label' aaname='Password' check:innerText='Password' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAcCAYAAACDKkZcAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHDSURBVHhe7ZdbboQwDEW7J9Y1bCViJ/DHJzsYzTJGYg9pHjaJk5SpqpqHdI8U0RDHUPnUoV/Lsth5ni0A/wnEAipALKACxAIqQCygAsQCKkAsoALEAipALKACxAIqQCygAsQCKkCsw3lZ03W2K0Y/rbR+Q54m/A7mSXMHxDocEmt40dzdGbxcvR3fdONuQKwrUItl36Pts661Tv3WyaRwstuJLkc5eC0WuXgWCVDORSyNlHu148Pdexhr/JXeJ39HM0CsC/BBrPCzcVEein2MrrxuFjpbXIuFZem4+HVcvSfFxblfawsYRaHcueAsMcXHZ0Csk6nFah2FomsJYfxg8RgufordCJLE3Gm/n9Me/x7VUZaLKqUNq0JqR7UfYp2APHJ4bEWhIjWLWhx3QjDex6PY009jeC5fjbtyl6xEEc+FWDehcRRm5EeXLHAO3W/mSeLG7yTO0TuRsk4VYkiOP3Ws+o8BYp3KvliiG/yie0V5ipxFoVmEn7619vfXYuEb65Lsi7Wth+G6TOgu3MHyNTdaxeaR5y9E2IQV7yBzJ0kaYnk4h4/Ff4XgKCAWUAFiARUgFlABYgEVIBZQAWIBBaz9BjBVcEjXV5FxAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                        </scg:List>
-                                      </uix:TargetAnchorable.Anchors>
-                                    </uix:TargetAnchorable>
-                                  </uix:NTypeInto.Target>
-                                </uix:NTypeInto>
-                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log In'" sap:VirtualizedContainerService.HintSize="434,159.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_5" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
-                                  <uix:NClick.Target>
-                                    <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="542, 416, 78, 38" CvTextArea="556, 425, 51, 22" CvTextArgument="Log In" CvType="Button" DesignTimeRectangle="544, 532, 75, 35" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Log In'" FullSelectorArgument="&lt;webctrl id='fs-login-button' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-login-button' tag='BUTTON' type='submit' class='button-component button--secondary' aaname='Log In' check:text='Log In' /&gt;" Guid="cb4653e6-7399-4463-9c0b-454f2d1e54a7" InformativeScreenshot="cd705dc7bd6e4a1099ab6ac2007277ec.png" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                      <uix:TargetAnchorable.Anchors>
-                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                          <uix:Target CvTextArea="397, 214, 247, 29" CvTextArgument="Session Timeout" CvType="Text" DesignTimeRectangle="398, 212, 555, 36" ElementType="Text" FriendlyName="'Session Timeout'" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='' aaname='Session Timeout' check:innerText='Session Timeout' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAi8AAAAoCAYAAAA2ThrVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAwnSURBVHhe7Z29axtLF8bf/8mVCoPAYEihymosMESkuMJwBYaIQESKawJGF4xIIVwYBYK4EGEIchHWEFwYFDCbwuhCQIGLDIEtAgsGgYsFwXlnpP2Y2Z2ZXVlxyNrPD05haTX7Nd7z7JkzZ/5HAAAAAAA5AuIFAAAAALkC4gUAAAAAuQLiBQAAAAC5AuIFAAAAALkC4gUAAAAAuQLiBQAAAAC5IlW8eM6IBu9a1NgpU3FtjdZ8KzypUOV5i3qnI3I8f+NHgntaD69D/dT1P80pPwZUF+7rKra4Fi4N/gw+q9Pgx2I34P5wL7vUPst5PwQAgCXQixfXpu5uUXJOeitS7dgmd+b/9oED8aI2iJdfjPA/mvt+CAAAS6AWL45FjQ3ZMa2tFWhzu0KVnYWVE9+vUWFvQM4jEDAPSry457Tv31OlPSlE93ijrN7Gt/1PEC+/kgfVDwEAYAkU4kV0Psy29ql/5ZCnEiW3DtnHNWk4qfx27H8JHgKig1x7M/I/Bb8DEC8AgMdKUrx87VIpcFZbbRrd+p8bmF62o9+sNci68b8AuQfi5fcF4gUA8FhJiBfnQ+0OD8QpWS98B8es9fmRZfA+YCBefl8gXgAAj5WEeBm9uZsIWYieIpXD3AcDN2OyjppU296kgr8vPnup9qpHw+upv1EKP0Y0iLWxtr5Jld0mdbLMgJpNaXLRp9ZzOX+nuFWhxkHfeBzLOI3p9ZD6Bw0pdyTLPtheouG7PwfsL8bMpdFpW5r5xa9b482ARveUW7K8eDHnvETtRd+5l/w+xM6JXR879tvpN4s6r6q0ue63v1Ge95n4djo8x17ci60oEX1+L/j1W2LK3HwGHu97QjuL/tuhwVVK379qh79J6zu6fib+j6qsfeVvCAAAD5SEeHE/Rg/M0qFNPzeG4tHkpCHlyKis/JdlSPz1aPxOzrNR2nqF2p81zsE5p/1tIRFVY8UXfZoohs0yiZfpiHqps7UKVHmtO1dZvDj8mLfE38atSI2Pjv/bn8e9ipfvDg1eGK4Ru4edK94D2T1/W41EasLKzGEbeioTfcPDiuH33ApUfTuiqSnhfOaQ9TqtHdZvdns00ulSiBcAAFiZZM7L9z5Vwwdhgervx+YHemY89tAtCw9Z5rhfsjfVC5vsy+H8TbYqREB0M5emn5qR89ioUvOwT9Ylb8Om4WmHmk9FZ1il/nf/hwGzMXVDEVCgzT1eq2Y4/719abE383r0Zs+s8HdSwKWKl9sRtUWhwZxwdJyKfSjPVRABO3Wq++0VntSpdWJF5yuJsDJ1v/k//0ncn3gpUXnLP3Z+H48GNFSdU6lDvWO/3wjb2Wc9ebv1Ftkq/cIEx2BPvEZFqh3o70WZnaNSBinb6Wn7rzZf7CeIl+l/fJ82WUyQBd9XDhd9gtsEOWcAgAdOUrxwkXEkigxm65tU5SHxywm5GRJ4VUiiY71O/f8ULoI7COFNPDlziQmPkt9GqU228u1WFkmlY7kNfhzBd/UTTaTCGVA9dGjJBGSzeJnS+cvIyRX2+jRWHac7pJYgcMpHcacpigBuGiE5m5ItnK9KbK3C/YmXhSmF261N7eA+B9s96yajGTFBoRrmHL8V+vJWi4YqvTC1qRMKoQI1PyVvWKId1VDV7YT6wvEU9ix2NWL8BPESkPY9AAA8VBTihcEd4pEhPD7PNWhT/2xMThYxw6MdoTMqUfuLwb1KkZGYcBALqpkcqceEAc9/2alQgw8F+B9zopB70rGKTN5X5vkQPIfGikVvjE5DnK3FBZbp+kgiKX48MfHywpLOQ+LGokaw3XqHskiMrNyveNHPTOPXP9quSv1r/4sY3udWuF0pLnbF68KPxTSqdnNOzeBelLo0FgXVMu1IUTfW1+PDWRAvAACwMmrx4sMTJNt7QkKsxopbDepeTPTDS+yBHbZhcsI+07NG2Lb0UHatSLw87dNEtz8Do6PoDfuus6JMTmP8thR+1zhLO1O2/XG0fVWKBMnixXys7I1/J9i2nR/xcjDUR4m+RE4+TFhWwQRgLdgudnzivuIROBXRvShIeSNitC5LO2L/TUTCIF4AAGBljOIlxHNpcjmgzquasrJuYIXttjIsL75F1z5kSCq97lMlaFdycA71n4r7a1Iva/THx7tsCWKsSLU3A7KvXXURPg16p+HQ4I+g7aTjVvJNiNS8PBeEnSgCaua3fWnb/IgXY18QnLxxv9ponEfDA/9zZu0v/scGxChO5f3E/5TIPgzakUWNluk5Nf125lEc/+M5EC8AALAy2cRLDG/q0PiCixlh2mpgG/t0HhsKiB7+a9T4Z5FUaLSzdiRedvoUuRG2b/bwLwffCVbcqs2TOVOFSCLx0jc+zPS8lWkoTO80RtQO28woIkRHJ52rLAIso2/Kp3gxOtyVxYsoJCvUPlP0s7j9E0VMItFsPh814jBpi4Zi6AXiBQAAVuZO4kWC10vhYkMQMXKoXHz438WSztj90qWaIQLEhUjdVPvkdkKDlCmvxadN6mmGwjKJl/gbtxad4FlGkORTvBijISuLF/G63sHCoSrxfJp0nj4SyDBcA4gXAABYmdXFS8DXrhARER/y4oP8LqZxxjOPnK8W9YxDWWVq6Wq9cG4mZPOib2Khu5jx2ULxWi8QLyYMjpshiRfTEAzEC8QLAABokMSL+2l/PkOHi4FMuSkS4gO7JNQbEXMPKtpZI6vi/eBCpEPNZzEhss4cTpa6F950LoZ4Bda4GIpP2c4kXrKKCDEJWUpMXUaQLLPtcuRXvIhJzLGhm6Uwn4+aEXXCSGTsfkC8AADAykjiRUxYzDIrKE6U2yKKF3kGzi9Z9+jGlorE1T8u+WCfeTT5UI9EUGz6sd5piHkWaUm2Pv92ov1oE3YhXrRoxQuvt+N/vqJoFnO2siT+SoJ0hYTdtHXGIF4AAI8VedhIqmehr62hRKrlIofXxRk+mYqo8VopG+VFnZZ3UZ0W56I7X4uosrWZOutD+WCfjmhw2KQaa3dzzzD9do4+imJyGvczVRriRYtWvLD+clIN25CvrRo+xZmvUVTZqdH+p2j7+5oqXTgyXU95thTECwAARMRyXjyy/xZm4ugqiSaIlf6PR208m1phGD2thL1LljAbSHQ6UkEy5qhMIkh6aw0jL+JQQsoQwMyOxEvmyAvjzkXq4ksZQLxk2q9BvEhLXaQNH3oj6oTRugK1LoXedecidbF2OOLUeFP9GmmfEC8AACCSTNj9YQkOlRmfuXM8pImrkAozj9zrIXWlBQjVERu+4GM4PLLR0CwPMKWRuAAfc/4jcbOYCNIm4xrK+4tv46pk3AXmJQbMTuM+lgeAeNFiEi/8PgpLXejqEPHp89ZfgvhWiIqftjzAjImbsG+WqHWhOKDpiLrP5On8SnEiFPJbPkcNAADyS1K8MLyvXaqKAiYwv+T+3JQzdMpSuF2COYhz0UGwt1K+KGLfr79hnbSo/kR8YKtXCpZEkN9GuLDixYB6sYX2qkKxsTnSGzaz2OKO1klbXtxxnTmqzLONfJZemFEloiBeMu3XKF4Yt+OYECgu1unSLai4romsJOoDpS3MyPqNomtwJu8jAc37cLRAqdw3ynv1sN6Rsp+JUZz1KnX8/yUszAgAeOgoxcsc16ZuhqUBAits79PgW0qOx8wl+7hGRcXvJduoUe9fXVseTU4a6W1w5/JurB5acofUllZjVhs/p3OFI0sVLxzmNHtSREplzHG9tpSrZ8siAOJFS5p44WSo68ON3+/4OlYSXIBnaKe420suIimSEPJxY/3icEgujyD6nyn72WwiVZwOTNsnAQDggaAXLz6eM15EI3YrVJEiIwXa3K5Q46BP1ldnqfL69GM0f1OtidEbHtXZbVLndERulrZ4G+9a1NgpC0KGH9Oi0q62QF0AL6530af2q5p8XjxRmFfaNazVlEm8+Eyvh/NaNOI+gmrAI0cprXwgXjLtN4t48eH3gk+Fr2wJojLD/Y7jOazvvZHb4Ym+/H9heJ0i4AXcqwG1ny9KEwTHUnvVISt4CRDOTS+SmTA7iNU6ynSfAAAgv6SKFwAAAACA3wmIFwAAAADkCogXAAAAAOQKiBcAAAAA5AqIFwAAAADkCogXAAAAAOQKiBcAAAAA5AqIFwAAAADkCogXAAAAAOQIov8DY7HkynOqbo4AAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
-                                        </scg:List>
-                                      </uix:TargetAnchorable.Anchors>
-                                    </uix:TargetAnchorable>
-                                  </uix:NClick.Target>
-                                </uix:NClick>
-                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="434,147.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Started new session.  Succesfully logged in with the Session Timeout login screen.&quot;]" />
-                                <Assign sap:VirtualizedContainerService.HintSize="434,85.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_7">
-                                  <Assign.To>
-                                    <OutArgument x:TypeArguments="x:Boolean">[blnFidelityAppReady]</OutArgument>
-                                  </Assign.To>
-                                  <Assign.Value>
-                                    <InArgument x:TypeArguments="x:Boolean">True</InArgument>
-                                  </Assign.Value>
-                                </Assign>
-                              </Sequence>
-                            </uix:NCheckState.IfExists>
-                            <uix:NCheckState.IfNotExists>
-                              <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="1628,1342.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_26">
-                                <sap:WorkflowViewStateService.ViewState>
-                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                  </scg:Dictionary>
-                                </sap:WorkflowViewStateService.ViewState>
-                                <uix:NCheckState DisplayName="Is the app already open" sap:VirtualizedContainerService.HintSize="1566,1226.6666666666667" sap2010:WorkflowViewState.IdRef="NCheckState_7" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="30" Version="V3">
-                                  <uix:NCheckState.IfExists>
-                                    <Sequence DisplayName="App is already open" sap:VirtualizedContainerService.HintSize="496,388.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_22">
-                                      <sap:WorkflowViewStateService.ViewState>
-                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                        </scg:Dictionary>
-                                      </sap:WorkflowViewStateService.ViewState>
-                                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="434,147.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Found active session.  Login not required.&quot;]" />
-                                      <Assign sap:VirtualizedContainerService.HintSize="434,85.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_8">
-                                        <Assign.To>
-                                          <OutArgument x:TypeArguments="x:Boolean">[blnFidelityAppReady]</OutArgument>
-                                        </Assign.To>
-                                        <Assign.Value>
-                                          <InArgument x:TypeArguments="x:Boolean">True</InArgument>
-                                        </Assign.Value>
-                                      </Assign>
-                                    </Sequence>
-                                  </uix:NCheckState.IfExists>
-                                  <uix:NCheckState.IfNotExists>
-                                    <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="1016,1005.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_25">
-                                      <sap:WorkflowViewStateService.ViewState>
-                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                        </scg:Dictionary>
-                                      </sap:WorkflowViewStateService.ViewState>
-                                      <uix:NCheckState DisplayName="If the app log out is presented, push it to log out and start over." sap:VirtualizedContainerService.HintSize="954,889.3333333333334" sap2010:WorkflowViewState.IdRef="NCheckState_6" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
-                                        <uix:NCheckState.IfExists>
-                                          <Sequence DisplayName="Target appears - Log out of Fidelity, kill chrome and start over." sap:VirtualizedContainerService.HintSize="450,628" sap2010:WorkflowViewState.IdRef="Sequence_23">
-                                            <sap:WorkflowViewStateService.ViewState>
-                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                              </scg:Dictionary>
-                                            </sap:WorkflowViewStateService.ViewState>
-                                            <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="5" DisplayName="Click 'Log Out'" sap:VirtualizedContainerService.HintSize="388,157" sap2010:WorkflowViewState.IdRef="NClick_6" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
-                                              <uix:NClick.Target>
-                                                <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z20746241" DesignTimeRectangle="628, 151, 54, 14" DesignTimeScaleFactor="1" ElementType="Text" FriendlyName="'Log Out'" FullSelectorArgument="&lt;webctrl aaname='Log Out' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Log Out' tag='A' type='' class='' check:innerText='LOG OUT' /&gt;" Guid="c7554865-5f25-48c8-ba8b-263d057aec48" ImageBase64="" InformativeScreenshot="c59c23af121d27b03555e217fa407305.png" ScopeSelectorArgument="&lt;html app='chrome.exe' omit:title='Cash Management | Fidelity.com' /&gt;" SearchSteps="FuzzySelector" Version="V2" Visibility="Interactive">
-                                                  <uix:TargetAnchorable.Anchors>
-                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                                      <uix:Target DesignTimeRectangle="22, 138, 130, 43" ElementType="Text" FriendlyName="'Fidelity.com Home'" FullSelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' type='' class='' check:innerText='Fidelity.com Home' /&gt;" SearchSteps="FuzzySelector" />
-                                                    </scg:List>
-                                                  </uix:TargetAnchorable.Anchors>
-                                                </uix:TargetAnchorable>
-                                              </uix:NClick.Target>
-                                            </uix:NClick>
-                                            <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="388,133" sap2010:WorkflowViewState.IdRef="KillProcess_3" ProcessName="chrome.exe" />
-                                            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="388,143" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Fidelity not responding as expected!  Not seeing the login prompt or the Cash Management window.  However, we do see the logout option so we'll log out and try again.&quot;]" />
-                                          </Sequence>
-                                        </uix:NCheckState.IfExists>
-                                        <uix:NCheckState.IfNotExists>
-                                          <Sequence DisplayName="Kill Chrome and start over" sap:VirtualizedContainerService.HintSize="450,431" sap2010:WorkflowViewState.IdRef="Sequence_24">
-                                            <sap:WorkflowViewStateService.ViewState>
-                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                              </scg:Dictionary>
-                                            </sap:WorkflowViewStateService.ViewState>
-                                            <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="388,133" sap2010:WorkflowViewState.IdRef="KillProcess_4" ProcessName="chrome.exe" />
-                                            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="388,143" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Fidelity not responding as expected!  Not seeing the login prompt, the Cash Management window or the log out option.  Will kill the browser and try again.&quot;]" />
-                                          </Sequence>
-                                        </uix:NCheckState.IfNotExists>
-                                        <uix:NCheckState.Target>
-                                          <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/portfolio/summary" CvTextArea="626, 148, 57, 11" CvTextArgument="LOG OUT" CvType="Text" DesignTimeRectangle="628, 151, 54, 14" DesignTimeScaleFactor="1" ElementType="Text" FriendlyName="'Log Out'" FullSelectorArgument="&lt;webctrl aaname='Log Out' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Log Out' tag='A' type='' class='' check:text='Log Out' /&gt;" Guid="a1b7ddc8-6e30-4ffb-b686-e26483caff2c" InformativeScreenshot="5830d5949fcd681f78f2b30669f3a7df.png" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                            <uix:TargetAnchorable.Anchors>
-                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                                <uix:Target CvTextArea="22, 139, 129, 33" CvTextArgument="Fidelity" CvType="Text" DesignTimeRectangle="22, 138, 130, 43" ElementType="Text" FriendlyName="'Fidelity.com Home'" FullSelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Fidelity.com Home' tag='A' type='' class='' check:innerText='Fidelity.com Home' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAIYAAAAvCAYAAAAmarK3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAmgSURBVHhe7VuJVxZVFOd/6bTv2aZZVuYx02yzXNLKyjS1sk65ZIuZuZC476ggoKKpqLjhhhuKhAoCAoq4g7iAGyIITt/ved8038yd9z6+D46Hc97P8zuH8+be++abufPeXZ5RTw2/zzI0dDOq1aj7LUNDN6OeG/OAZWjoZtTzYx+0DA3djHp+XOAPQ0MXjWMYsjSOYcjSOIYhS+MYhixDdozp6X9bsbunh83BS/sKO+/NfoO9LvlzyhDP3Dr+8E9/1pZkj9jOrF6kfHd2e2tewL6KUvb31KHsvUl2nvFKkO17zZAco8uMdlak+GnlIGFr9s7JNMJj2vZoz/w6Fp0vIG0euH9OL1KO2/gbzcAjMXOBkHth3EPW9VvXaNSL2vpaq2304x7795IhOUZ02mj6CeGhrr7OemXik8JW7tmDNMqjsV93x6ltSJPHqcsnWL2m4LaiTTQLj2+TvxBy/RJ70QiP/ScyPLbvNUNyjN3H0uknhIfM0j3CzuuTnrXuBP754cK18565dfxt7Y+kzSP53wRWrymoWgXqAqvAi+MfFnLxe+fQKA+5SuqeT2X1paD5m5Nax3hx/CPWzbqbdGvhYeLmP4WtX9b8QCM8Vh5c6plfxw15q0mbx5Bl/Vi9SDlgcR+agceeknRb9mhFIY3y+HjBO0JuRMp3NMIjNXelbbO5qXWMQUs/o9sKH80ZWOEr8kNz7t0LM2bTLDwmbR3L6qmIF6/CyNXfs3rNQa1jJAUCKBVmpsewehwHLO4tvjSevVmdnvO7WKPXj7Dm7ppqjV433Ppw7puOa2/TXfDYV7o7yJZku5inra+XfGLNSJ9orTi4xNp5dKt14FSW4OYj6wNzTROZTtu/n2D1wYKyXJqFR4/YLkKu07SXmN/6P9+f08G2efH6BdLmMXTlYKHzTSB2geMhoHfbA79M6GHblOyfpHr2fUSA7JTXOkbJhaN0Wzw+i+/G6rnZbW5H0uBRUHY4SB4OgNiEw+Gzh6yBSz61pm4bTyM83F/tqzHPWIv3L7TqG+pJQg3EEIhhnDbATtPbkgSPs1WnbVnMp8KYDSOFHLaTpgIcTM4PfpX0MV3hsTF/bZA8qHSMjlNbkyoPxB5uT/NjzJYxpMVj/p6ZtuywVYPFNqBCw50G8QJU+GheJ9smHrxq21HBHaeMSh1KV3isOpRsy5ZePEajPPCMIYeVt6lw/mqZPT+YUbKDrngB5+8w5YUgeVDpGPBmFXYUb2H1OGYc30laPOTy13vhu1bt7Vs0Gj7KHQ8HW87Vmit0pfE4U3XKtgXqAt4RKd8KOV39B6uxtHnwdBaNRo5zVWdsu9iKVfhj3TBb1kmlY2wrVOfpOhyrKBJ2EACqVgB4rVx5/LaPxiLl0DJh76Xox5QrS9mVs1bCvlirsDyfRnh0nfWa/Vwu3bhIozzaT35OyI3d+CuN8ED8BrnXJrUSK6AfqmtveCqllxX3cLrypH2vmwpSadQLxFRSzk1fx9BV60LBon3zhK1vkj+nER5bCzcKuV4LutIIDzy8nDMHrGs1V2nEH7LSilK+H8qvnLMDzD6BlUqFzxd9JOT6LvqQRngcOv2vkAO3F22mUR7I+CCHrVOF7UVptk1JBNZ+OHGpRMi8M+t1X4fDh4qSvtuupK9j9EvsSSbCh8w0lmTF0QiPP9f/LOTwlaswftPvQg5B5MXrFTTqBR4GZNpMeFS5hWClkL/307gPaJRH15mvCjldSR/ZE+R09R9cgwxkV+csp1Ee8vk4uT4vha56UXKhWMj8cyCJRryYuUOdTfo6xoKMWWQiPNTU1dg/HB6sAgIwyKpWgqqbleJFw56uQoj9GnLI+5sCyGJkFRPLrwpfJHQXcrpMANVkyIEV18pplIcMUJ3EauyHovICoYNWBIfjgYC49YS778aPvo5xpDyPzISH9OLNwo4+ALvr3Yj8VUDaJ+9NV0GVtZVdR7fRSGTIL8sV9uCQKlRVV9r3GKcpg6P/BDldcIgGobTpJFJxP+B+/Qpw+KD6xL3H2nSSdQzdFwlPRFDH6bqp60DK5Vy33ciGFKgKqADEC/giIi3lSyzPThLzDg9kGyqkFayz7zHUji/6JCpg5ZY2nVR9HJgbASuHUHtHrGPoGlN7j+/y6PgRKa0KqEBCDl6uwtu0x+uC4srqy0IOhTcVcFaCqwBylC9RFwPJWEBX/3FmDVkn9tIoD7k1uYkCX2OBLQtVX86em6xjbMhfQ6Z4yKaYjqEGYHjZfvuhBIJh2NQFxesOpwi5kavV281b01+27zNmy1+edFASwaaUQ31ABRmgjkodRiM8lmUnCjm8JFWaiszBLxboHtuZpEIHskPOFkfWMfDVqYBTWJyem8hKVEAMADlU3nRAAIhUUJeqwiFgU1cul2kqzn+oIIPEXpq+THFFoZADsaWoMGT5V0IO26MKWBllAO9mKM/MCS7lVdHjGJ/EvU+meDTm4Ev8vrmkxWPCplFCTtcMCxWIixAfwWZ02h80ygNOhhXh5OVSGuGBrQT2pmgcTRardFuds+OLJp4OuD9kQlzL/XbDbZJS42ZttfXmtDYefRU9jqHL05dmxQfJq1h8/ghp8ZB7NzqMTQGZPYBNUYeRNQkQcZUKMjjuG68ugDlPa6lSTjfQBZZ6kro0VwIJQP9A+pwWCNrRNxmcfPf8rYoex8g5k03meMhDvTrqAjDnyoMawa3bNXTFH7rGGlYA5z2gJB8uZNUWRAbWcMe/I+s8rYWWvQpYeaRdXcnciR9XDLT1JHVlfCDvXI6QRasBRwrQSc0+td8u2/sxyDHaTXxK+QBQtAo1TUVzRgV32qTKywFE7/hqVJBla0m07nXHBtxAGRuBndPO98v701UeewJfoZTFkQAVnLZRsMMKogPeCSq5Uk8Sp8RUQFyG4w7YunB+BM6RWbrbOnnpuOc3uhnkGKitOyNyN7nSrB8RYHE2JBFXuHWQJsPDkYMjY8kP/L02d4Xd90C3l7MlKRtxbuKQCuok2SczgxpgOGOKpTUxc76w7WzTO4lilYrOcx9Ig7l7A51bkyRWGjgeinKcDihjMTe3FG6gX8IDulI2ITNWVDzzynJECd5ph6NnKzFsGURHVpWhYat2ru74aPCB4TScbC2oaByjBRG9H6wCaA+om4j1IgjmbIRK4xgtiLr6ksScnVNY/cbQOEYLYahnQhEzyQwpEhrHaCGctWMSvXp/oHkmK7qR0jhGCyFXX0KfBUUuZFvozzTl/6ExjmHI0jiGIUvjGIYsjWMYsjSOYcjSOIYhS+MYhiyNYxgyfND6D9UDjoISkMVyAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                              </scg:List>
-                                            </uix:TargetAnchorable.Anchors>
-                                          </uix:TargetAnchorable>
-                                        </uix:NCheckState.Target>
-                                      </uix:NCheckState>
-                                    </Sequence>
-                                  </uix:NCheckState.IfNotExists>
-                                  <uix:NCheckState.Target>
-                                    <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" DesignTimeRectangle="304, 483, 328, 79" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Checking $9,622.13'" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='' class='pvd-tile__tile selected-account-card' aaname='Checking * Z06832372' check:innerText='Checking&amp;#xD;&amp;#xA;*&amp;#xD;&amp;#xA;Z06832372' /&gt;" Guid="2abfc20b-fdd2-467e-a02d-e2c617bf6fc6" InformativeScreenshot="6ecbd052e95383b9f1588bca23dd115c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" SearchSteps="FuzzySelector" Version="V2" Visibility="Interactive">
-                                      <uix:TargetAnchorable.Anchors>
-                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                          <uix:Target CvTextArea="302, 439, 91, 18" CvTextArgument="Accounts" CvType="Text" DesignTimeRectangle="304, 435, 295, 32" ElementType="Text" FriendlyName="'Accounts'" FullSelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' type='' class='' aaname='Accounts' check:innerText='Accounts' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAASsAAAAkCAYAAADRhRzVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAATbSURBVHhe7du9SyNbGAbw+TOmDGwj3EK7pFTYwrDFDdgIFpJKhi0uwxYSbhGGW0jYYglbBbtJIcRiyRYLsRHGQhiLC1oIY7EwhcUUFlNYpHnuOfORzMQTJxu9uoNP8QPJvJlzIszDe05OtPF4DCKi3x3DiohKgWFFRKXAsCKiUmBYEVEpMKyIqBQYVkRUCgwrIiqFx8Pquoe6pkHb7MFTXScieiGPhpV7sAZNhpW2hs6FuoaI6CXMD6twhJauYe2fLqxVDfr+CKGq7o3x+w0R3g3YP9XXiej/MTesguOmeCibGNyO4R3WJ3+rat8ShhXR65gTVh56m5lu6m4EU3RZ9UNPUfu2MKyIXocyrMKTFvSZfapo/2q1AzdTNyu8GaK710DtndznEmH3Rx3GlyG8YLY2gNu30FxfEePI2gpquxbsM3+mToTDSRfGVg2VqE5DpdoQ9xzBv8/Xjcc+7C1Rs2XDz70ec9ry/Rac7OvnVjR+64cPR86nWonGiOfTgZPpJOOQiueQkx3v1hGfv44VEezyWqXahHV8iSC9TkRLU4RVgMGueNh2B/mHLPpmUEfrJMzUTnlHzUmgPNB2prV3Dqx1XV2X61hCETA1RU2iamB4k9ZKS4TVTxsN1b1TuhgjCazCsEq6T1WNdZYZk4iW8jCs5obSnBCTLjqoyQdT34DZdxGEyethgMvvXTS/ukltgOFeHFSVrQ5GN9MxwhsHdtvCIAkr/2g76nr0dRP2RTDZ3A9vXdh/bcQdWe5IxRPC6l0Dne+iA0rnLcbo7cTznF36zlsGBt+MqL7Z96dzDTw4hya65/laIvp1D8IqWu5V5yz3RCitaXX0rrOvhxh9kkFQEx2EuuuaEEG4IQNoxy44t+Wh917cUzcxulNdl2PKMMkuVZcPq4YImGxt5HaApgyybFcoFIVV7WMPoyt/GnxE9CzyYZUcV5AP3WPWDtJOSUqC5c+iABKdxg8zen/rVH19QszDlGP9nQ+KnNNWdK/tozRonjmsxmK5KuewYFiNQxdWVY4xVdk00D0N8nVEtJRcWMXHFfIPnJLewmjSObjorIrXFgirtPsoDKtgCEOOs0BYGd/SMHjlsJLufYy+GGhMNuolPTNHIlpWJqzi4wra+4Kf1kRLQQ3N4/QBnC4DC0+5p8vAvYEyUKaesAzUDAwV73mRsMq6D+FfdOM9sZ2iz0tERaZhlYRQ8VmqpJPKbG6H59Zkg70lv6pPuy7xwHpnPZiTDXYfg2TjurLbhZPdYL+9xPAgs8EehYK4Z9WYu8Guz4SA047vXfs4gJfO4S7e5N6IlrfPFVbiPen/KTlC4X7ehtV34AWZz3TVi8Nqb8jjC0RPlISV6FT25YO+QMcguJ/lbwbz57Ce/+hCIOb02NEFsRSdPVEvOrfGo3tuTw+rNNQn90yWnXHnprLAFw9EVCgOq/SbL9WxBJV0Ofcp/3vB4Hr2UOgGmu0BLmcPhd4nhzCzh0K3DHRPHobG4odCY+GVDfNDel8dK+vxwUz3UHZEYomYncsyYSWC/bJvoh59RjHv/aRrevCZxNgfTNj/cr+K6DnkNtiJiH5XDCsiKgWGFRGVAsOKiEqBYUVEpcCwIqJSYFgRUSkwrIioFBhWRFQKDCsiKgWGFRGVAsOKiEqBYUVEJTDGf1sTfAdPp0f/AAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                        </scg:List>
-                                      </uix:TargetAnchorable.Anchors>
-                                    </uix:TargetAnchorable>
-                                  </uix:NCheckState.Target>
-                                </uix:NCheckState>
-                              </Sequence>
-                            </uix:NCheckState.IfNotExists>
-                            <uix:NCheckState.Target>
-                              <uix:TargetAnchorable BrowserURL="https://login.fidelity.com/ftgw/Fas/Fidelity/RtlCust/Refresh/Init/df.chf.ra/?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvElementArea="543, 348, 362, 36" CvType="InputBox" DesignTimeRectangle="544, 350, 360, 34" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FriendlyName="'INPUT password'" FullSelectorArgument="&lt;webctrl id='password' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='form-control' aaname='Password' /&gt;" Guid="537800bd-e5fc-49b2-a9fb-f301318f7cf5" InformativeScreenshot="aa310f2451f9dc6883659ea05a930a07.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log In to Fidelity Investments' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                                <uix:TargetAnchorable.Anchors>
-                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                    <uix:Target CvTextArea="472, 358, 57, 12" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="383, 350, 146, 24" ElementType="Text" FriendlyName="'Password'" FullSelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='fs-password-label' tag='LABEL' type='' class='col-xs-3 col-sm-2 col-md-3 control-label' aaname='Password' check:innerText='Password' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJYAAAAcCAYAAACDKkZcAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHDSURBVHhe7ZdbboQwDEW7J9Y1bCViJ/DHJzsYzTJGYg9pHjaJk5SpqpqHdI8U0RDHUPnUoV/Lsth5ni0A/wnEAipALKACxAIqQCygAsQCKkAsoALEAipALKACxAIqQCygAsQCKkCsw3lZ03W2K0Y/rbR+Q54m/A7mSXMHxDocEmt40dzdGbxcvR3fdONuQKwrUItl36Pts661Tv3WyaRwstuJLkc5eC0WuXgWCVDORSyNlHu148Pdexhr/JXeJ39HM0CsC/BBrPCzcVEein2MrrxuFjpbXIuFZem4+HVcvSfFxblfawsYRaHcueAsMcXHZ0Csk6nFah2FomsJYfxg8RgufordCJLE3Gm/n9Me/x7VUZaLKqUNq0JqR7UfYp2APHJ4bEWhIjWLWhx3QjDex6PY009jeC5fjbtyl6xEEc+FWDehcRRm5EeXLHAO3W/mSeLG7yTO0TuRsk4VYkiOP3Ws+o8BYp3KvliiG/yie0V5ipxFoVmEn7619vfXYuEb65Lsi7Wth+G6TOgu3MHyNTdaxeaR5y9E2IQV7yBzJ0kaYnk4h4/Ff4XgKCAWUAFiARUgFlABYgEVIBZQAWIBBaz9BjBVcEjXV5FxAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                  </scg:List>
-                                </uix:TargetAnchorable.Anchors>
-                              </uix:TargetAnchorable>
-                            </uix:NCheckState.Target>
-                          </uix:NCheckState>
-                        </Sequence>
-                      </uix:NCheckState.IfNotExists>
-                      <uix:NCheckState.Target>
-                        <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/prgw/digital/login/full-page?AuthRedUrl=https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" CvTextArea="1123, 538, 7, 8" CvTextArgument="o" CvType="Text" DesignTimeRectangle="769, 523, 382, 37" DesignTimeScaleFactor="1" ElementType="InputBoxPassword" FriendlyName="'INPUT dom-pswd-input'" FullSelectorArgument="&lt;webctrl id='dom-pswd-input' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='dom-pswd-input' tag='INPUT' type='password' class='pvd-input__input' aaname=' Password' /&gt;" Guid="35c6618d-6c33-417a-ad39-261c2d5043b2" InformativeScreenshot="3567b4f74f5f9264330e84b079f9197e.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Log in to Fidelity' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
-                          <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                              <uix:Target CvTextArea="768, 496, 75, 14" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="769, 493, 74, 20" ElementType="Text" FriendlyName="'Password'" FullSelectorArgument="&lt;webctrl class='pvd-label__label' idx='2' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl class='pvd-label__label' type='' tag='LABEL' aaname=' ' check:innerText='Password' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAE4AAAAYCAYAAABUfcv3AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHBSURBVFhH7ZXtjcMwCIYzY6QuFGWVdJR0kP7oGD5/gMGAry39U6m8ErqLYzA84HRJIZcCnFMBzqkA51SAcyrAORXgnCJwtz0ty2LafoM9P6jHda0M1usDVppeAldMOv6K3gC3pxOWis4N4F2O9Ivo3ODUujmZwicLDyRb03GHl1m9Id1aDLNRZm5n2sGXf0pUXNFwAnEY/hQTfU8fuEc6LhSkuprgipGfhlaMwGloxcD/fqSVP2fx/b1I3NfBiKIHYzUZ+beY//m/BM62+Q8EwW175LMUJjhOIAn98T08b3v1wwLkFerNGiaMNX4DdFjnZBKH9d5EFzirQJYQMwRlTRyHqCduPGOAAskX/+oHhbUYAq6Vq5xMrBNBVs39ZYNQz79xQhYUNA7nI3hYbC6uxWk5tf/LPpjaPh3USH5G1XeAsw9ACCppEL6XhzdZReNavp7FF4sECGu+tvUvi0eN4vlTbHVVB3Cskf6r+go421rh8z3t/ewjbDejmAaq98/jFmM1TcBxSJZ9fFVVgrlD40+2DY6KtwrUV2SWT58sPhlM6hMg983AVT2rjUTgQm8pwDkV4JwKcE4FOKcCnEsp/QEU8IlmI20m8wAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
-                            </scg:List>
-                          </uix:TargetAnchorable.Anchors>
-                        </uix:TargetAnchorable>
-                      </uix:NCheckState.Target>
-                      <sap:WorkflowViewStateService.ViewState>
-                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                        </scg:Dictionary>
-                      </sap:WorkflowViewStateService.ViewState>
-                    </uix:NCheckState>
-                    <If Condition="[blnFidelityAppReady]" DisplayName="If the broswer is open let's make sure we are on Cash Management" sap:VirtualizedContainerService.HintSize="2790,693.3333333333334" sap2010:WorkflowViewState.IdRef="If_3">
-                      <If.Then>
-                        <Sequence sap:VirtualizedContainerService.HintSize="996,509.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_30">
-                          <sap:WorkflowViewStateService.ViewState>
-                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                            </scg:Dictionary>
-                          </sap:WorkflowViewStateService.ViewState>
-                          <uix:NCheckState DisplayName="Is the app already open" sap:VirtualizedContainerService.HintSize="954,422" sap2010:WorkflowViewState.IdRef="NCheckState_10" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Timeout="30" Version="V3">
-                            <uix:NCheckState.IfExists>
-                              <Sequence DisplayName="Confirmed, keep going." sap:VirtualizedContainerService.HintSize="450,107.33333333333333" sap2010:WorkflowViewState.IdRef="Sequence_28">
-                                <sap:WorkflowViewStateService.ViewState>
-                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                  </scg:Dictionary>
-                                </sap:WorkflowViewStateService.ViewState>
-                              </Sequence>
-                            </uix:NCheckState.IfExists>
-                            <uix:NCheckState.IfNotExists>
-                              <Sequence DisplayName="Target does not appear - Go to Cash Management " sap:VirtualizedContainerService.HintSize="450,200.66666666666666" sap2010:WorkflowViewState.IdRef="Sequence_29">
-                                <sap:WorkflowViewStateService.ViewState>
-                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                  </scg:Dictionary>
-                                </sap:WorkflowViewStateService.ViewState>
-                                <uix:NGoToUrl DelayAfter="15" DisplayName="Go To URL" sap:VirtualizedContainerService.HintSize="388,84.66666666666667" sap2010:WorkflowViewState.IdRef="NGoToUrl_2" Url="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" Version="V3" />
-                              </Sequence>
-                            </uix:NCheckState.IfNotExists>
-                            <uix:NCheckState.Target>
-                              <uix:TargetAnchorable BrowserURL="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" DesignTimeRectangle="304, 483, 328, 79" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Checking $9,622.13'" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='' class='pvd-tile__tile selected-account-card' aaname='Checking * Z06832372' check:innerText='Checking&amp;#xD;&amp;#xA;*&amp;#xD;&amp;#xA;Z06832372' /&gt;" Guid="2abfc20b-fdd2-467e-a02d-e2c617bf6fc6" InformativeScreenshot="6ecbd052e95383b9f1588bca23dd115c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" SearchSteps="FuzzySelector" Version="V2" Visibility="Interactive">
-                                <uix:TargetAnchorable.Anchors>
-                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                    <uix:Target CvTextArea="302, 439, 91, 18" CvTextArgument="Accounts" CvType="Text" DesignTimeRectangle="304, 435, 295, 32" ElementType="Text" FriendlyName="'Accounts'" FullSelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='accountsHeader' tag='SPAN' type='' class='' aaname='Accounts' check:innerText='Accounts' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAASsAAAAkCAYAAADRhRzVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAATbSURBVHhe7du9SyNbGAbw+TOmDGwj3EK7pFTYwrDFDdgIFpJKhi0uwxYSbhGGW0jYYglbBbtJIcRiyRYLsRHGQhiLC1oIY7EwhcUUFlNYpHnuOfORzMQTJxu9uoNP8QPJvJlzIszDe05OtPF4DCKi3x3DiohKgWFFRKXAsCKiUmBYEVEpMKyIqBQYVkRUCgwrIiqFx8Pquoe6pkHb7MFTXScieiGPhpV7sAZNhpW2hs6FuoaI6CXMD6twhJauYe2fLqxVDfr+CKGq7o3x+w0R3g3YP9XXiej/MTesguOmeCibGNyO4R3WJ3+rat8ShhXR65gTVh56m5lu6m4EU3RZ9UNPUfu2MKyIXocyrMKTFvSZfapo/2q1AzdTNyu8GaK710DtndznEmH3Rx3GlyG8YLY2gNu30FxfEePI2gpquxbsM3+mToTDSRfGVg2VqE5DpdoQ9xzBv8/Xjcc+7C1Rs2XDz70ec9ry/Rac7OvnVjR+64cPR86nWonGiOfTgZPpJOOQiueQkx3v1hGfv44VEezyWqXahHV8iSC9TkRLU4RVgMGueNh2B/mHLPpmUEfrJMzUTnlHzUmgPNB2prV3Dqx1XV2X61hCETA1RU2iamB4k9ZKS4TVTxsN1b1TuhgjCazCsEq6T1WNdZYZk4iW8jCs5obSnBCTLjqoyQdT34DZdxGEyethgMvvXTS/ukltgOFeHFSVrQ5GN9MxwhsHdtvCIAkr/2g76nr0dRP2RTDZ3A9vXdh/bcQdWe5IxRPC6l0Dne+iA0rnLcbo7cTznF36zlsGBt+MqL7Z96dzDTw4hya65/laIvp1D8IqWu5V5yz3RCitaXX0rrOvhxh9kkFQEx2EuuuaEEG4IQNoxy44t+Wh917cUzcxulNdl2PKMMkuVZcPq4YImGxt5HaApgyybFcoFIVV7WMPoyt/GnxE9CzyYZUcV5AP3WPWDtJOSUqC5c+iABKdxg8zen/rVH19QszDlGP9nQ+KnNNWdK/tozRonjmsxmK5KuewYFiNQxdWVY4xVdk00D0N8nVEtJRcWMXHFfIPnJLewmjSObjorIrXFgirtPsoDKtgCEOOs0BYGd/SMHjlsJLufYy+GGhMNuolPTNHIlpWJqzi4wra+4Kf1kRLQQ3N4/QBnC4DC0+5p8vAvYEyUKaesAzUDAwV73mRsMq6D+FfdOM9sZ2iz0tERaZhlYRQ8VmqpJPKbG6H59Zkg70lv6pPuy7xwHpnPZiTDXYfg2TjurLbhZPdYL+9xPAgs8EehYK4Z9WYu8Guz4SA047vXfs4gJfO4S7e5N6IlrfPFVbiPen/KTlC4X7ehtV34AWZz3TVi8Nqb8jjC0RPlISV6FT25YO+QMcguJ/lbwbz57Ce/+hCIOb02NEFsRSdPVEvOrfGo3tuTw+rNNQn90yWnXHnprLAFw9EVCgOq/SbL9WxBJV0Ofcp/3vB4Hr2UOgGmu0BLmcPhd4nhzCzh0K3DHRPHobG4odCY+GVDfNDel8dK+vxwUz3UHZEYomYncsyYSWC/bJvoh59RjHv/aRrevCZxNgfTNj/cr+K6DnkNtiJiH5XDCsiKgWGFRGVAsOKiEqBYUVEpcCwIqJSYFgRUSkwrIioFBhWRFQKDCsiKgWGFRGVAsOKiEqBYUVEJTDGf1sTfAdPp0f/AAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
-                                  </scg:List>
-                                </uix:TargetAnchorable.Anchors>
-                              </uix:TargetAnchorable>
-                            </uix:NCheckState.Target>
-                          </uix:NCheckState>
-                        </Sequence>
-                      </If.Then>
-                      <If.Else>
-                        <Sequence sap2010:WorkflowViewState.IdRef="Sequence_31" />
-                      </If.Else>
-                    </If>
-                  </Sequence>
-                </ActivityAction>
-              </uix:NApplicationCard.Body>
-              <uix:NApplicationCard.TargetApp>
-                <uix:TargetApp Area="-1928, -8, 1936, 1096" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKXSURBVDhPdVNpT1NREH38CdFfoCGuUVGkirhEwUDihhIxbnH5QEgMikQtYGWRUiGCglTCEqoB0RYEWfrBpaQUTNMCBQTKTqGUskjUoFQZZ6Z9pIiel0nuuzNn7pnz7hP+BgCsHnD2yl4aVRZlY45DqcuerDRXtI3ODidSzlO2Epj06ZnoTEmsvukKSPeD0Jzd4J+2luNAlj9IMjZCSu1d19jsaALVemhu0Iahv7E6NEcCIdmBTDqZfxiOPT0IgfL1cEV1hveCHm6B8NxgaLOZXi9rYrGZU0VihDIEzhYdhUOPAiC1TgoxZZfg9LMjEP5kL5wvPsE1tB6eHkxgMnZaE6eOdgVnbuUTqaDEoMQGu0DbVQOvTC94HPSEcxL5BnyXQHLt7QXk+grtY61pO9LWLZ2e+yETrj2PAp31HYzODEO/0wotg3q4WBKBpDtwSx3tboSe2GZHpIKqpbCTTCJ5YSiNRiHy3PwX6JvsxUMApr45wTTyCS5gEyKL8dZSaRYev1dM0QuNEK+JgarWCibOfJ8GtbmMGxCsjm7QmMshvT4JLpdGwr7MbVCkz3MIeR+znN4NaOYuu4XligoW8em2d0KGVsbeiAoK9bkOodxYaqERyHkyhwrIsMiCMEB1HMVN+VDaXMA15MG5ouNsZnW7xiRYHT33dj7w445kYl3HGziFn02hvc+ni/jhmueRghSbuXaPYhMMTQ9I+epKq2Jd9N2vqqKW5BmHmt1ML8hq4lnB/qztIG+Q/cQtX74LXeOWZJIvkqnZ78VfbpYXJubGWQHdC1SeyGQC5nwMfboqsQkZ+D/QGE19Og0uV/4P3fYOWVJN3IJhoJGL/4GvGNcxlpO9gUlfjBsYDRifPUHrWIxVnjIPBOEPJbR2sBHtwqAAAAAASUVORK5CYII=" InformativeScreenshot="63be0555f3e0d82d7a780cb90112b0a9.jpg" Selector="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" Title="Cash Management | Fidelity.com" Url="https://digital.fidelity.com/ftgw/digital/cashmanagement/account/Z06832372" />
-              </uix:NApplicationCard.TargetApp>
-              <sap:WorkflowViewStateService.ViewState>
-                <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                </scg:Dictionary>
-              </sap:WorkflowViewStateService.ViewState>
-            </uix:NApplicationCard>
-          </Sequence>
-        </ui:InterruptibleWhile.Body>
-        <sap:WorkflowViewStateService.ViewState>
-          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-            <x:Boolean x:Key="IsPinned">False</x:Boolean>
-          </scg:Dictionary>
-        </sap:WorkflowViewStateService.ViewState>
-      </ui:InterruptibleWhile>
-      <If Condition="[blnFidelityAppReady]" DisplayName="Did we log in successfully?" sap:VirtualizedContainerService.HintSize="2962,444.6666666666667" sap2010:WorkflowViewState.IdRef="If_4">
-        <sap:WorkflowViewStateService.ViewState>
-          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-            <x:Boolean x:Key="IsPinned">False</x:Boolean>
-          </scg:Dictionary>
-        </sap:WorkflowViewStateService.ViewState>
-        <If.Then>
-          <Sequence sap:VirtualizedContainerService.HintSize="300,81.33333333333333" sap2010:WorkflowViewState.IdRef="Sequence_34">
-            <sap:WorkflowViewStateService.ViewState>
-              <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-              </scg:Dictionary>
-            </sap:WorkflowViewStateService.ViewState>
-          </Sequence>
-        </If.Then>
-        <If.Else>
-          <Sequence sap:VirtualizedContainerService.HintSize="376,179.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_35">
-            <sap:WorkflowViewStateService.ViewState>
-              <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-              </scg:Dictionary>
-            </sap:WorkflowViewStateService.ViewState>
-            <Throw Exception="[New Exception(&quot;ERROR: Fidelity app would not start.  The Fidelity site may be down.  Will stop trying and try again later.&quot;)]" sap:VirtualizedContainerService.HintSize="334,92" sap2010:WorkflowViewState.IdRef="Throw_2" />
-          </Sequence>
-        </If.Else>
-      </If>
-      <Sequence DisplayName="Sequence" sap:VirtualizedContainerService.HintSize="2962,104.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_36">
-        <sap:WorkflowViewStateService.ViewState>
-          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-          </scg:Dictionary>
-        </sap:WorkflowViewStateService.ViewState>
-      </Sequence>
     </Sequence>
   </Sequence>
 </Activity>

@@ -6,8 +6,8 @@
   "OriginalIconFileName": null,
   "Arguments": [
     {
-      "Name": "uieFidelityApp",
-      "DisplayName": "uieFidelityApp",
+      "Name": "uieSiteApp",
+      "DisplayName": "uieSiteApp",
       "Category": null,
       "Tooltip": null,
       "Placeholder": null,
@@ -18,8 +18,8 @@
       "DataSourceItems": null
     },
     {
-      "Name": "blnFidelityAppReady",
-      "DisplayName": "blnFidelityAppReady",
+      "Name": "blnSiteAppReady",
+      "DisplayName": "blnSiteAppReady",
       "Category": null,
       "Tooltip": null,
       "Placeholder": null,
