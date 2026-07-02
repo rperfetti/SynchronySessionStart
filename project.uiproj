@@ -1,0 +1,6 @@
+{
+  "Name": "Synchrony Session Start",
+  "ProjectType": "Library",
+  "Description": "Start Sam's (Synchrony) Session",
+  "MainFile": "NewActivity.xaml"
+}
