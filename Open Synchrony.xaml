@@ -52,6 +52,10 @@
       <x:String>UiPath.Platform.ObjectLibrary</x:String>
       <x:String>System.Linq.Expressions</x:String>
       <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.Shared.Telemetry</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -122,9 +126,11 @@
       <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
       <AssemblyReference>UiPath.Workflow</AssemblyReference>
       <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Open Synchrony" sap:VirtualizedContainerService.HintSize="1201,1772" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Open Synchrony" sap:VirtualizedContainerService.HintSize="1201,6242" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="ss:SecureString" Name="encryptionKey" />
       <Variable x:TypeArguments="x:String" Name="strFilePath" />
@@ -191,26 +197,53 @@
         </scg:List>
       </ui:MultipleAssign.AssignOperations>
     </ui:MultipleAssign>
-    <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="Login Retry loop till the Synchrony app is confirmed opened or too many attempts" sap:VirtualizedContainerService.HintSize="594,271" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+    <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="Login Retry loop till the Synchrony app is confirmed opened or too many attempts" sap:VirtualizedContainerService.HintSize="594,4997" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
       <ui:InterruptibleWhile.Body>
-        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="568,140" sap2010:WorkflowViewState.IdRef="Sequence_16">
+        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="592,4898" sap2010:WorkflowViewState.IdRef="Sequence_16">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Browser Chrome: Synchrony" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="558,4213" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OutUiElement="[uieSiteApp]" ScopeGuid="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V2" WindowResize="Maximize">
+          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Chrome Synchrony" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="558,4838" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OutUiElement="[uieSiteApp]" ScopeGuid="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V2" WindowResize="Maximize">
             <uix:NApplicationCard.Body>
               <ActivityAction x:TypeArguments="x:Object">
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                 </ActivityAction.Argument>
-                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="556,4041" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="556,4643" sap2010:WorkflowViewState.IdRef="Sequence_15">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
+                  <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="522,602" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+                    <ui:CommentOut.Body>
+                      <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,491" sap2010:WorkflowViewState.IdRef="Sequence_40">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="[UiPath.UIAutomationNext.Enums.NTypeByClipboardMode.Always]" DisplayName="Type Into 'id.synchrony.com/idp/en…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_5" InteractionMode="HardwareEvents" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Text="http://synchrony.com/signin" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="id.synchrony.com/idp/en/standard/login" CVScreenId="08a5e4b0-dc8c-4c9a-9869-762e0a15ee21" CvElementArea="120, 51, 1633, 38" CvType="InputBox" DesignTimeRectangle="166, 59, 1543, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Synchrony Sign In - Google Chrome' role='pane' /&gt;&lt;ctrl name='Address and search bar' role='editable text' /&gt;" Guid="74560c22-8b3a-4991-8a54-73723bfe3848" InformativeScreenshot="bc0a40c6987c78254c1a61ed5d3c4e70.jpg" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Synchrony Sign In - Google Chrome' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                  <uix:Target CVScreenId="08a5e4b0-dc8c-4c9a-9869-762e0a15ee21" CvElementArea="44, 13, 240, 34" CvTextArea="78, 22, 98, 15" CvTextArgument="Synchrony Sign In" CvType="Button" DesignTimeRectangle="36, 8, 256, 41" ElementType="TabPage" FuzzySelectorArgument="&lt;ctrl name='Synchrony Sign In - Google Chrome' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Synchrony Sign In - Memory usage - 60.2 MB' role='page tab' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Synchrony Sign In - Memory usage - 60.2 MB' /&gt;" Guid="e621ce35-2b24-4917-a190-757551131b22" SearchSteps="FuzzySelector, CV" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NTypeInto.Target>
+                        </uix:NTypeInto>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Start Over'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,185" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="id.synchrony.com/idp/en/standard/login" CVScreenId="c7e9edc6-2ff8-4cc8-be87-7a8f22538684" CvElementArea="794, 711, 349, 53" CvTextArea="929, 730, 78, 15" CvTextArgument="Start Over" CvType="Button" DesignTimeRectangle="796, 714, 344, 48" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Start Over' tag='BUTTON' /&gt;" Guid="7e83b86a-72ad-4841-b543-43d2428587c3" InformativeScreenshot="b6e4707f5b3a9e739c62bb5ed947dccd.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Sign In' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                      </Sequence>
+                    </ui:CommentOut.Body>
+                  </ui:CommentOut>
                   <Assign sap:VirtualizedContainerService.HintSize="522,175" sap2010:WorkflowViewState.IdRef="Assign_1">
                     <Assign.To>
                       <OutArgument x:TypeArguments="x:Int32">[intRetryCount]</OutArgument>
@@ -228,31 +261,31 @@
                             <x:Boolean x:Key="IsPinned">False</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="DebuggerApi" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Text="[strSiteUsername]" Version="V3">
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="[UiPath.UIAutomationNext.Enums.NClickMode.None]" ClipboardMode="[UiPath.UIAutomationNext.Enums.NTypeByClipboardMode.Always]" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Text="[(strSiteUsername)]" Version="V3">
                           <uix:NTypeInto.Target>
-                            <uix:TargetAnchorable BrowserURL="samsclub.syf.com/accounts/login" CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 472, 278, 52" CvType="InputBox" DesignTimeRectangle="608, 495, 215, 22" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='userId' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='text' class='sc-dGCmGc hjjgNH' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='User ID' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7c1f71c0-fc97-416a-a8d5-2fae9f93755b" InformativeScreenshot="e92751ece3ea76c4dd4c2f2fdd319ce1.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Your Sam&amp;apos;s Club Credit Card Account' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable BrowserURL="id.synchrony.com/idp/en/standard/login" CVScreenId="8afc1955-45fb-42c6-8f83-a5160ac29414" ContentHash="27p8tXRNJ0iuiU00XixavQ" CvElementArea="802, 468, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 496, 268, 18" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='username' tag='INPUT' type='text' class='sc-jlZhew jvDWSY' aaname='Username' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="cad2e786-0b82-4353-bbf5-3ccb47ae09aa" InformativeScreenshot="efb2fac3ee5af284cf4505ba5ce301e6.jpg" Reference="CDglzfgYuku58a8NQgfdog/3Gp3zIvk70KFUY9RsGPdKw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Sign In' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                               <uix:TargetAnchorable.Anchors>
                                 <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                  <uix:Target CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 472, 278, 52" CvType="InputBox" DesignTimeRectangle="608, 487, 55, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='sc-fAGzit mkGNs' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='User ID' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='User ID' /&gt;" Guid="f8196d48-ebe7-4b1c-b9b8-b047d2c5066d" SearchSteps="FuzzySelector, CV" />
+                                  <uix:Target CVScreenId="8afc1955-45fb-42c6-8f83-a5160ac29414" CvElementArea="802, 468, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 484, 77, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='sc-cwHptR bnguCJ' aaname='Username' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username' /&gt;" Guid="a0500e60-a1a5-4607-b608-6aefa58dffd8" SearchSteps="FuzzySelector, CV" />
                                 </scg:List>
                               </uix:TargetAnchorable.Anchors>
                             </uix:TargetAnchorable>
                           </uix:NTypeInto.Target>
                         </uix:NTypeInto>
-                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="DebuggerApi" IsPassword="True" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" SecureText="[strSitePassword]" Version="V3">
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="[UiPath.UIAutomationNext.Enums.NClickMode.None]" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="HardwareEvents" IsPassword="True" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" SecureText="[strSitePassword]" Version="V3">
                           <uix:NTypeInto.Target>
-                            <uix:TargetAnchorable BrowserURL="samsclub.syf.com/accounts/login" CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 583, 278, 53" CvType="InputBox" DesignTimeRectangle="608, 607, 148, 22" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='password' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='password' class='sc-dGCmGc jBnKPx masked' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='Password' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="2158cd32-f88e-4ef8-9c19-0bac59e4a39d" InformativeScreenshot="4fe7bfac77fc7fcbb84ce0d98936f52e.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Your Sam&amp;apos;s Club Credit Card Account' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable BrowserURL="id.synchrony.com/idp/en/standard/login" CVScreenId="d27860f7-b18a-4585-95d5-7c31d96db3e7" ContentHash="3BRd6yDatUecxrWXS-ebZg" CvElementArea="801, 548, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 575, 268, 18" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='sc-jlZhew jvDWSY' aaname='Password' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c46fef9e-3489-4f78-b724-b1e619e00fce" InformativeScreenshot="d6908f425dff58f9afdb903858520fbf.jpg" Reference="CDglzfgYuku58a8NQgfdog/5J9LkwsJFkiN0jmYdQywaQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Sign In' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                               <uix:TargetAnchorable.Anchors>
                                 <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                  <uix:Target CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 583, 278, 53" CvType="InputBox" DesignTimeRectangle="608, 599, 72, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Password' tag='LABEL' type='' class='sc-fAGzit mkGNs' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Password' /&gt;" Guid="cd888ef7-c3e1-454d-b35a-c52adf8be565" SearchSteps="FuzzySelector, CV" />
+                                  <uix:Target CVScreenId="d27860f7-b18a-4585-95d5-7c31d96db3e7" CvElementArea="801, 548, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 563, 72, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Password' tag='LABEL' type='' class='sc-cwHptR bnguCJ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Password' /&gt;" Guid="c956d4e3-800d-415c-99bb-3a4fadf2d37b" SearchSteps="FuzzySelector, CV" />
                                 </scg:List>
                               </uix:TargetAnchorable.Anchors>
                             </uix:TargetAnchorable>
                           </uix:NTypeInto.Target>
                         </uix:NTypeInto>
-                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log in'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Sign in'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V3">
                           <uix:NClick.Target>
-                            <uix:TargetAnchorable BrowserURL="samsclub.syf.com/accounts/login" CVScreenId="7ce96673-ac03-419a-8811-5a619c693e80" CvElementArea="562, 705, 278, 51" CvTextArea="660, 723, 102, 15" CvTextArgument="SECURE LOGIN" CvType="Button" DesignTimeRectangle="564, 707, 275, 48" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='secure-login' tag='BUTTON' /&gt;" Guid="f62f20ec-5ac2-4c36-afb8-79ebbba33560" InformativeScreenshot="02350f21239a3b56458aefafadef1153.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Your Sam&amp;apos;s Club Credit Card Account' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                            <uix:TargetAnchorable BrowserURL="id.synchrony.com/idp/en/standard/login" CVScreenId="26328d62-e87f-4286-a037-f3527e8550b4" ContentHash="xCi8p3vvfEar1tXQLMZEaQ" CvElementArea="802, 612, 333, 53" CvTextArea="953, 630, 52, 19" CvTextArgument="Sign In" CvType="Button" DesignTimeRectangle="804, 615, 328, 48" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" Guid="b4f18d2f-d0e1-4865-9750-eb366e6c2693" InformativeScreenshot="9a5394b47c57b60549f5eb888ca92d55.jpg" Reference="CDglzfgYuku58a8NQgfdog/VuN5W77d7kiyoiC0JuQgUA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Sign In' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
                           </uix:NClick.Target>
                         </uix:NClick>
                         <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Activity'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7b4039e8-c9a3-4bdc-bce5-afeb2f6fa0bd" Version="V5">
@@ -483,10 +516,10 @@
                       </Sequence>
                     </uix:NCheckState.IfNotExists>
                     <uix:NCheckState.Target>
-                      <uix:TargetAnchorable BrowserURL="samsclub.syf.com/accounts/login" CVScreenId="2ed39bcd-826a-4108-b211-e7ef7ca51205" CvElementArea="562, 472, 278, 52" CvType="InputBox" DesignTimeRectangle="608, 474, 231, 48" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' class='sc-kCMKrZ kdEqAG' parentid='root' tag='DIV' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="fe9b6982-c017-4eb9-813c-753fcc73f5d0" InformativeScreenshot="47093ed97dbaa7eb8553bfcbaf05a7c1.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Your Sam&amp;apos;s Club Credit Card Account' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable BrowserURL="id.synchrony.com/idp/en/standard/login" CVScreenId="b5c0142d-5162-4e5d-83b7-f395526261a8" ContentHash="PqBpd4HWgEurqqs93LhAOA" CvElementArea="802, 468, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 471, 284, 48" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' class='sc-eldPxv dumcYx' matching:class='fuzzy' fuzzylevel:class='0.0' tag='DIV' aaname='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' innertext='Username' /&gt;" Guid="066f5e59-078e-4da0-9c1d-1e03a75fb792" InformativeScreenshot="15c28efe2e980318e81b0d72486b8313.jpg" Reference="CDglzfgYuku58a8NQgfdog/fM3ksZEmPEerHQhiwITE8Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Sign In' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                         <uix:TargetAnchorable.Anchors>
                           <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                            <uix:Target CVScreenId="2ed39bcd-826a-4108-b211-e7ef7ca51205" CvElementArea="562, 472, 278, 52" CvType="InputBox" DesignTimeRectangle="608, 487, 55, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' aaname='User ID' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' innertext='User ID' check:innerText='User ID' /&gt;" Guid="1ec98132-d0ef-421d-8857-0d41e5a77658" SearchSteps="FuzzySelector, CV" />
+                            <uix:Target CVScreenId="b5c0142d-5162-4e5d-83b7-f395526261a8" CvElementArea="802, 468, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 484, 77, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='sc-cwHptR bnguCJ' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='Username' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username' /&gt;" Guid="5e061c50-2a1c-4b08-8eb6-a4718438b645" SearchSteps="FuzzySelector, CV" />
                           </scg:List>
                         </uix:TargetAnchorable.Anchors>
                       </uix:TargetAnchorable>
@@ -553,7 +586,7 @@
               </ActivityFunc>
             </uix:NApplicationCard.OCREngine>
             <uix:NApplicationCard.TargetApp>
-              <uix:TargetApp Area="-1928, -8, 1936, 1096" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKXSURBVDhPdVNpT1NREH38CdFfoCGuUVGkirhEwUDihhIxbnH5QEgMikQtYGWRUiGCglTCEqoB0RYEWfrBpaQUTNMCBQTKTqGUskjUoFQZZ6Z9pIiel0nuuzNn7pnz7hP+BgCsHnD2yl4aVRZlY45DqcuerDRXtI3ODidSzlO2Epj06ZnoTEmsvukKSPeD0Jzd4J+2luNAlj9IMjZCSu1d19jsaALVemhu0Iahv7E6NEcCIdmBTDqZfxiOPT0IgfL1cEV1hveCHm6B8NxgaLOZXi9rYrGZU0VihDIEzhYdhUOPAiC1TgoxZZfg9LMjEP5kL5wvPsE1tB6eHkxgMnZaE6eOdgVnbuUTqaDEoMQGu0DbVQOvTC94HPSEcxL5BnyXQHLt7QXk+grtY61pO9LWLZ2e+yETrj2PAp31HYzODEO/0wotg3q4WBKBpDtwSx3tboSe2GZHpIKqpbCTTCJ5YSiNRiHy3PwX6JvsxUMApr45wTTyCS5gEyKL8dZSaRYev1dM0QuNEK+JgarWCibOfJ8GtbmMGxCsjm7QmMshvT4JLpdGwr7MbVCkz3MIeR+znN4NaOYuu4XligoW8em2d0KGVsbeiAoK9bkOodxYaqERyHkyhwrIsMiCMEB1HMVN+VDaXMA15MG5ouNsZnW7xiRYHT33dj7w445kYl3HGziFn02hvc+ni/jhmueRghSbuXaPYhMMTQ9I+epKq2Jd9N2vqqKW5BmHmt1ML8hq4lnB/qztIG+Q/cQtX74LXeOWZJIvkqnZ78VfbpYXJubGWQHdC1SeyGQC5nwMfboqsQkZ+D/QGE19Og0uV/4P3fYOWVJN3IJhoJGL/4GvGNcxlpO9gUlfjBsYDRifPUHrWIxVnjIPBOEPJbR2sBHtwqAAAAAASUVORK5CYII=" InformativeScreenshot="f7a5dd2bd958536207a213269180b0c0.jpg" Selector="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" Url="https://www.synchrony.com/accounts/?client=sams">
+              <uix:TargetApp Area="-1928, -8, 1936, 1096" BrowserType="Chrome" ContentHash="Bcnr2buSg0OaYVe3oFmdsQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKXSURBVDhPdVNpT1NREH38CdFfoCGuUVGkirhEwUDihhIxbnH5QEgMikQtYGWRUiGCglTCEqoB0RYEWfrBpaQUTNMCBQTKTqGUskjUoFQZZ6Z9pIiel0nuuzNn7pnz7hP+BgCsHnD2yl4aVRZlY45DqcuerDRXtI3ODidSzlO2Epj06ZnoTEmsvukKSPeD0Jzd4J+2luNAlj9IMjZCSu1d19jsaALVemhu0Iahv7E6NEcCIdmBTDqZfxiOPT0IgfL1cEV1hveCHm6B8NxgaLOZXi9rYrGZU0VihDIEzhYdhUOPAiC1TgoxZZfg9LMjEP5kL5wvPsE1tB6eHkxgMnZaE6eOdgVnbuUTqaDEoMQGu0DbVQOvTC94HPSEcxL5BnyXQHLt7QXk+grtY61pO9LWLZ2e+yETrj2PAp31HYzODEO/0wotg3q4WBKBpDtwSx3tboSe2GZHpIKqpbCTTCJ5YSiNRiHy3PwX6JvsxUMApr45wTTyCS5gEyKL8dZSaRYev1dM0QuNEK+JgarWCibOfJ8GtbmMGxCsjm7QmMshvT4JLpdGwr7MbVCkz3MIeR+znN4NaOYuu4XligoW8em2d0KGVsbeiAoK9bkOodxYaqERyHkyhwrIsMiCMEB1HMVN+VDaXMA15MG5ouNsZnW7xiRYHT33dj7w445kYl3HGziFn02hvc+ni/jhmueRghSbuXaPYhMMTQ9I+epKq2Jd9N2vqqKW5BmHmt1ML8hq4lnB/qztIG+Q/cQtX74LXeOWZJIvkqnZ78VfbpYXJubGWQHdC1SeyGQC5nwMfboqsQkZ+D/QGE19Og0uV/4P3fYOWVJN3IJhoJGL/4GvGNcxlpO9gUlfjBsYDRifPUHrWIxVnjIPBOEPJbR2sBHtwqAAAAAASUVORK5CYII=" InformativeScreenshot="f7a5dd2bd958536207a213269180b0c0.jpg" Reference="CDglzfgYuku58a8NQgfdog/PSfG4440aE-fOKqTIA6IRg" Selector="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" Url="[strSynchURL]">
                 <uix:TargetApp.Arguments>
                   <InArgument x:TypeArguments="x:String" />
                 </uix:TargetApp.Arguments>
@@ -581,7 +614,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:InterruptibleWhile>
-    <If Condition="[blnSiteAppReady]" DisplayName="Did we log in successfully?" sap:VirtualizedContainerService.HintSize="594,89" sap2010:WorkflowViewState.IdRef="If_1">
+    <If Condition="[blnSiteAppReady]" DisplayName="Did we log in successfully?" sap:VirtualizedContainerService.HintSize="594,403" sap2010:WorkflowViewState.IdRef="If_1">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>

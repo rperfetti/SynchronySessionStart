@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="27p8tXRNJ0iuiU00XixavQ" Reference="CDglzfgYuku58a8NQgfdog/3Gp3zIvk70KFUY9RsGPdKw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="id.synchrony.com/idp/en/standard/login" CVScreenId="8afc1955-45fb-42c6-8f83-a5160ac29414" CvElementArea="802, 468, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 496, 268, 18" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='username' tag='INPUT' type='text' class='sc-jlZhew jvDWSY' aaname='Username' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="cad2e786-0b82-4353-bbf5-3ccb47ae09aa" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Sign In' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8afc1955-45fb-42c6-8f83-a5160ac29414" CvElementArea="802, 468, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 484, 77, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='sc-cwHptR bnguCJ' aaname='Username' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username' /&gt;" Guid="a0500e60-a1a5-4607-b608-6aefa58dffd8" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="efb2fac3ee5af284cf4505ba5ce301e6.jpg" xmlns="">0RZe8zhYdiUOxjDA6laHs9w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

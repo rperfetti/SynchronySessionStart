@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Synchrony",
+  "Type": "Screen",
+  "Id": "PSfG4440aE-fOKqTIA6IRg",
+  "Reference": "CDglzfgYuku58a8NQgfdog/PSfG4440aE-fOKqTIA6IRg",
+  "ParentRef": "CDglzfgYuku58a8NQgfdog/iAgzL20Fzkym-2tsNYrhlQ",
+  "Created": "2026-09-15T13:20:14.7487178Z",
+  "Updated": "2026-09-15T13:20:14.7487178Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

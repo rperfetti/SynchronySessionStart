@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PqBpd4HWgEurqqs93LhAOA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="id.synchrony.com/idp/en/standard/login" CVScreenId="b5c0142d-5162-4e5d-83b7-f395526261a8" CvElementArea="802, 468, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 471, 284, 48" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' class='sc-eldPxv dumcYx' matching:class='fuzzy' fuzzylevel:class='0.0' tag='DIV' aaname='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' innertext='Username' /&gt;" Guid="066f5e59-078e-4da0-9c1d-1e03a75fb792" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Sign In' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b5c0142d-5162-4e5d-83b7-f395526261a8" CvElementArea="802, 468, 333, 53" CvType="InputBox" DesignTimeRectangle="848, 484, 77, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='sc-cwHptR bnguCJ' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='Username' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Username' /&gt;" Guid="5e061c50-2a1c-4b08-8eb6-a4718438b645" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="15c28efe2e980318e81b0d72486b8313.jpg" xmlns="">0Bw9eTc40gkONsjlmgrcITA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

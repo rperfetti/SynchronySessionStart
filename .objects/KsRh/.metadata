@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Synchrony",
+  "Type": "App",
+  "Id": "KsRhNSM4c0yzPjl6kCW7Bg",
+  "Reference": "CDglzfgYuku58a8NQgfdog/KsRhNSM4c0yzPjl6kCW7Bg",
+  "Created": "2026-09-15T13:20:14.6602936Z",
+  "Updated": "2026-09-15T13:20:14.6602936Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

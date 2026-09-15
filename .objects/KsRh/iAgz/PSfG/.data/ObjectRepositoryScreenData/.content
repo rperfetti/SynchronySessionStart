@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="Bcnr2buSg0OaYVe3oFmdsQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-1928, -8, 1936, 1096" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKXSURBVDhPdVNpT1NREH38CdFfoCGuUVGkirhEwUDihhIxbnH5QEgMikQtYGWRUiGCglTCEqoB0RYEWfrBpaQUTNMCBQTKTqGUskjUoFQZZ6Z9pIiel0nuuzNn7pnz7hP+BgCsHnD2yl4aVRZlY45DqcuerDRXtI3ODidSzlO2Epj06ZnoTEmsvukKSPeD0Jzd4J+2luNAlj9IMjZCSu1d19jsaALVemhu0Iahv7E6NEcCIdmBTDqZfxiOPT0IgfL1cEV1hveCHm6B8NxgaLOZXi9rYrGZU0VihDIEzhYdhUOPAiC1TgoxZZfg9LMjEP5kL5wvPsE1tB6eHkxgMnZaE6eOdgVnbuUTqaDEoMQGu0DbVQOvTC94HPSEcxL5BnyXQHLt7QXk+grtY61pO9LWLZ2e+yETrj2PAp31HYzODEO/0wotg3q4WBKBpDtwSx3tboSe2GZHpIKqpbCTTCJ5YSiNRiHy3PwX6JvsxUMApr45wTTyCS5gEyKL8dZSaRYev1dM0QuNEK+JgarWCibOfJ8GtbmMGxCsjm7QmMshvT4JLpdGwr7MbVCkz3MIeR+znN4NaOYuu4XligoW8em2d0KGVsbeiAoK9bkOodxYaqERyHkyhwrIsMiCMEB1HMVN+VDaXMA15MG5ouNsZnW7xiRYHT33dj7w445kYl3HGziFn02hvc+ni/jhmueRghSbuXaPYhMMTQ9I+epKq2Jd9N2vqqKW5BmHmt1ML8hq4lnB/qztIG+Q/cQtX74LXeOWZJIvkqnZ78VfbpYXJubGWQHdC1SeyGQC5nwMfboqsQkZ+D/QGE19Og0uV/4P3fYOWVJN3IJhoJGL/4GvGNcxlpO9gUlfjBsYDRifPUHrWIxVnjIPBOEPJbR2sBHtwqAAAAAASUVORK5CYII=" Selector="&lt;html app='chrome.exe' title='Cash Management | Fidelity.com' /&gt;" Url="[strSynchURL]">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="f7a5dd2bd958536207a213269180b0c0.jpg" xmlns="">0BdMNqpA6gUSzUATJxpDUhw</imageRef>
+    </TargetApp>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="strSynchURL" />
+    </scg:List>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

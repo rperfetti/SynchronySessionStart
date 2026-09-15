@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xCi8p3vvfEar1tXQLMZEaQ" Reference="CDglzfgYuku58a8NQgfdog/VuN5W77d7kiyoiC0JuQgUA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="id.synchrony.com/idp/en/standard/login" CVScreenId="e64d775f-846e-4eb7-8178-64551dd0b7ae" CvElementArea="802, 612, 333, 53" CvTextArea="953, 630, 52, 19" CvTextArgument="Sign In" CvType="Button" DesignTimeRectangle="804, 615, 328, 48" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" Guid="d3d84541-ea9a-4bd1-a3ed-0d453c5872af" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Synchrony Sign In' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9a5394b47c57b60549f5eb888ca92d55.jpg" xmlns="">0kFvm1s3rdEqUO-GQJ4zxxA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
